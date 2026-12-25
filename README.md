@@ -1,4 +1,6 @@
 # Silver Vault Pro
+
+[![Automated release](https://github.com/faresnov/silvervault-pro/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/silvervault-pro/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/silvervault-pro?include_prereleases)](https://github.com/faresnov/silvervault-pro/releases)
 A privacy-oriented personal precious-metal inventory and market-analysis desktop application. This public **1.5 source snapshot** is based on a personal experimental project; the app's private starter holdings and preferences have been removed. No executable binaries, saved vaults, price history or personal financial records are included.
 
 ## Features
@@ -23,3 +25,12 @@ Starts with an empty inventory and automatic network requests disabled. Use the 
 Fares Al-Shubeilat · [Professional portfolio](https://faresnov.com)
 
 MIT for the original project code. Third-party services and trademarks retain their respective rights.
+
+## v1.5.1-preview.1 release
+
+Preserved privacy-sanitized v1.5 desktop source plus a new platform-independent inventory calculator.
+
+- [Source releases](https://github.com/faresnov/silvervault-pro/releases)
+- [Engineering tutorial & reference](docs/ENGINEERING_GUIDE.md)
+- [Changelog](CHANGELOG.md)
+- [Contribution guide](CONTRIBUTING.md)

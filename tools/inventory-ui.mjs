@@ -1,0 +1,9 @@
+import {summarize} from './inventory.mjs';
+const by=id=>document.getElementById(id);let lots=[],last=null,seq=0;
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+function refresh(){try{last=summarize(lots,by('price').valueAsNumber);by('summary').textContent='Fine troy ounces: '+last.fineOz.toFixed(3)+'\nReference value: '+money(last.referenceValue)+'\nKnown cost: '+money(last.knownCost)+'\nDifference: '+(last.difference===null?'Incomplete cost records':money(last.difference));by('download').disabled=false;by('error').textContent='';}catch(e){last=null;by('summary').textContent='Reference value unavailable';by('download').disabled=true;by('error').textContent=e.message;}
+ by('lots').replaceChildren();for(const lot of lots){const li=document.createElement('li'),name=document.createElement('span'),del=document.createElement('button');name.textContent=lot.label+' · '+(lot.grossOz*lot.purity).toFixed(3)+' fine oz';del.textContent='Remove';del.onclick=()=>{lots=lots.filter(x=>x.id!==lot.id);refresh()};li.append(name,del);by('lots').append(li)}}
+by('form').onsubmit=e=>{e.preventDefault();const lot={id:'lot-'+(++seq),label:by('label').value,grossOz:by('gross').valueAsNumber,purity:by('purity').valueAsNumber,costUsd:by('cost').value===''?null:by('cost').valueAsNumber};try{summarize([...lots,lot],0);lots.push(lot);by('label').value='';by('gross').value='';by('cost').value='';refresh()}catch(error){by('error').textContent=error.message}};
+by('price').oninput=refresh;
+by('download').onclick=()=>{if(!last)return;const url=URL.createObjectURL(new Blob([JSON.stringify({lots,summary:last},null,2)],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download='inventory-report.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+refresh();
