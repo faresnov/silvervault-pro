@@ -3,6 +3,14 @@
 **Personal precious-metals inventory source preview.** [Try the offline calculator](https://faresnov.com/open-source/inventory-calculator). Native desktop build remains a preview.
 
 [![Automated release](https://github.com/faresnov/silvervault-pro/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/silvervault-pro/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/silvervault-pro?include_prereleases)](https://github.com/faresnov/silvervault-pro/releases)
+
+## Start here
+
+[Product overview and worked example](https://faresnov.com/software/silvervault-pro) · [Versioned release v1.5.1-preview.1](https://github.com/faresnov/silvervault-pro/releases/tag/v1.5.1-preview.1) · [Technical guide](docs/ENGINEERING_GUIDE.md) · [Try offline calculator](https://faresnov.com/open-source/inventory-calculator)
+
+**Documented fictional example:** Fictional gross troy weight: **2 oz** · Purity: **99.9%** · Fine troy weight: **1.998 oz** · At fictional $25/fine oz: **$49.95**.
+
+This is an arithmetic example, not a market valuation or investment recommendation. The browser calculator has no persistent holdings or live price feed.
 A privacy-oriented personal precious-metal inventory and market-analysis desktop application. This public **1.5 source snapshot** is based on a personal experimental project; the app's private starter holdings and preferences have been removed. No executable binaries, saved vaults, price history or personal financial records are included.
 
 ## Features
@@ -41,4 +49,8 @@ Preserved privacy-sanitized v1.5 desktop source plus a new platform-independent 
 
 - [SilverVault iOS](https://github.com/faresnov/silvervault-ios) — Swift inventory model and mobile source preview
 
-[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/silvervault-pro/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+[All ten software projects and worked examples](https://faresnov.com/engineering#catalog) · [Report an issue](https://github.com/faresnov/silvervault-pro/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+
+## Cite this software
+
+Al-Shubeilat, F. (2026). *SilverVault Pro* (v1.5.1-preview.1) [Computer software]. [Versioned source release](https://github.com/faresnov/silvervault-pro/releases/tag/v1.5.1-preview.1). Use [CITATION.cff](CITATION.cff) and [ORCID 0009-0005-3147-0691](https://orcid.org/0009-0005-3147-0691) to identify the author and exact version. No DOI is asserted for this release.

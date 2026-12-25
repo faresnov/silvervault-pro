@@ -7,6 +7,13 @@ authors:
     family-names: Al-Shubeilat
     orcid: "https://orcid.org/0009-0005-3147-0691"
 repository-code: "https://github.com/faresnov/silvervault-pro"
-url: "https://faresnov.com/engineering"
+url: "https://faresnov.com/software/silvervault-pro"
 license: MIT
 version: "1.5.1-preview.1"
+date-released: 2026-12-25
+keywords:
+  - "desktop-app"
+  - "inventory-management"
+  - "javascript"
+  - "precious-metals"
+  - "windows"
