@@ -1,0 +1,1 @@
+On Linux x86-64 with Python 3, GCC, binutils with i386pep support and libLLVM.so.19.1 installed, run python3 libs.py then bash compile. The embedded interface is index.html. The supplied rsrc.s contains the icon and application manifest.

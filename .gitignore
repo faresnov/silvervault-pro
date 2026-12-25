@@ -1,0 +1,12 @@
+*.exe
+*.obj
+*.a
+*.dll
+*.def
+source/vault.s
+source/final.s
+Vault.json
+Previous.json
+*.bak
+exports/
+__pycache__/

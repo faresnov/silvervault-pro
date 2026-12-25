@@ -1,0 +1,710 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Silver Vault Pro 1.5</title>
+<meta name=theme-color content="#101d29"><meta name=apple-mobile-web-app-capable content=yes><link rel=icon href="data:image/png;base64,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">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09131d;color:#edf4fa;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;--mint:#70e5c5;--muted:#9ab0c2;--edge:#26394a;color-scheme:dark}header,main,nav{max-width:1140px;margin:auto;padding:18px 24px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-top:max(20px,env(safe-area-inset-top));font-size:20px;letter-spacing:-.6px}header strong:before{content:'◈';color:var(--mint);margin-right:9px;font-size:27px;vertical-align:-1px}em{font:700 10px system-ui;letter-spacing:1px;color:var(--mint);padding:4px 7px;background:#163d40;border-radius:6px;vertical-align:3px}nav{display:flex;overflow:auto;padding-block:0;gap:4px;scrollbar-width:none}aside{background:#09131df5;position:sticky;top:0;z-index:3;border-bottom:1px solid var(--edge)}button,a{font:600 14px system-ui;cursor:pointer;color:var(--mint);text-decoration:none}button{background:#203447;border:none;border-radius:10px;padding:12px 15px;min-height:42px}button:hover{filter:brightness(1.22)}nav button{background:none;white-space:nowrap;color:var(--muted);border-radius:0;border-bottom:3px solid transparent}nav .active{color:var(--mint);border-color:var(--mint)}.primary{background:var(--mint);color:#0c2830}main{padding-bottom:110px}section,.hero{background:#111f2d;padding:21px;border:1px solid var(--edge);border-radius:18px;margin:0 0 15px;min-width:0}.hero{background:radial-gradient(circle at 87% 35%,#254856,transparent 43%),linear-gradient(115deg,#142a3f,#102133);position:relative;overflow:hidden;padding:28px}.hero svg{position:absolute;right:4%;top:5%;width:30%;height:90%}.hero div{position:relative}h1,h2,h3,p{margin:0 0 12px}h1{font-size:27px;letter-spacing:-1px}h2{font-size:18px;letter-spacing:-.4px}h3{font-size:15px}p,small,label,.muted{color:var(--muted);font-size:13px}small{display:block}b{overflow-wrap:anywhere}.big{font-weight:650;font-size:clamp(34px,5vw,52px);letter-spacing:-1.7px}.cap{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:#aac5d8;font-weight:700}.grid,.fields,.stats{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(auto-fit,minmax(136px,1fr));margin:12px 0}.stat{background:#0b1824;border:1px solid #213343;padding:14px;border-radius:13px;min-width:0}.stat b{font-size:21px;letter-spacing:-.6px}.line{border-top:1px solid var(--edge);padding:13px 0}.good{color:var(--mint)}.warn{color:#ffd18a}.bad{color:#ff9999}input,select,textarea{width:100%;min-width:0;background:#091621;border:1px solid #32485b;color:white;font:16px system-ui;border-radius:9px;padding:10px;margin-top:5px}textarea{min-height:110px}label{display:block;min-width:0}form button{margin-top:12px}progress{display:block;width:100%;height:8px;border:0;appearance:none;margin:10px 0;background:#28394b;border-radius:7px;overflow:hidden}progress::-webkit-progress-bar{background:#28394b}progress::-webkit-progress-value{background:var(--mint)}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}th,td{padding:12px 10px;text-align:right;border-bottom:1px solid var(--edge)}th{font-size:12px;color:var(--muted)}td:first-child,th:first-child{text-align:left;padding-left:0}details{padding:10px 0}summary{cursor:pointer;color:var(--mint)}#msg{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#d7fff3;color:#10293a;font-weight:600;padding:14px 20px;border-radius:14px;z-index:5;width:max-content;max-width:92%;box-shadow:0 5px 35px #0006}#msg:empty{display:none}canvas{width:100%;height:240px;touch-action:pan-y}#status{font-size:12px;color:var(--muted);margin-bottom:14px}a{display:inline-block;padding:6px 8px 6px 0}button:disabled{opacity:.5}
+@media(max-width:720px){.grid{display:block}header,nav,main{padding-inline:14px}nav button{padding:11px 10px}section,.hero{padding:16px}.hero svg{width:33%;top:-12%;right:1%}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat{padding:11px}.stat b{font-size:18px}header{font-size:17px}header button{padding:9px}h1{font-size:24px}.fields{gap:10px}}
+
+@media(min-width:990px){
+ body{padding-left:222px;background:radial-gradient(ellipse at 80% 0%,#122431,transparent 65%),#08131c;min-height:100vh}
+ aside{position:fixed;inset:0 auto 0 0;width:222px;background:#0d1b28;border-right:1px solid #233848;padding:88px 12px 0}
+ nav{display:grid;padding:0;gap:6px}nav button{border:0;border-radius:10px;padding:14px;text-align:left;font-weight:500;color:#bbcbdb}
+ nav button:before{content:attr(data-symbol);display:inline-block;text-align:center;width:24px;margin-right:13px;font-size:19px;line-height:1}
+ nav .active{background:#1c3b42;border-color:transparent}nav button:hover{background:#142835}
+ header strong{position:fixed;z-index:5;left:21px;top:19px;font-size:18px}
+ header{padding:24px 30px 10px}header:before{content:attr(data-page);font-weight:650;font-size:24px}
+ main{padding:5px 30px 48px}header,main{max-width:1420px}
+ .hero{padding:25px 30px}.hero svg{right:3%;height:76%;top:2%}
+ section{box-shadow:0 8px 22px #020a111a}
+ #status{font-size:13px}.stats{gap:10px}.grid .stats{grid-template-columns:1fr 1fr}
+ #sync{position:fixed;bottom:24px;left:18px;max-width:185px;z-index:6;font-size:12px;color:#9cbdc8}
+ @media(max-height:640px){aside{overflow-y:auto;padding-top:68px}nav button{padding:9px}#sync{position:static}header strong{background:#0d1b28}}
+}
+button:focus-visible,a:focus-visible{outline:2px solid #70e5c5}
+body.inWallet #status{display:none}
+body.inWallet header{padding-bottom:18px}
+@media(min-width:990px){aside{overflow-y:auto;padding-bottom:48px}nav button{padding-block:11px}#tabs button:nth-child(9){grid-row:2}#tabs button:last-child{grid-row:3}}
+@media(min-width:990px) and (max-height:705px){#sync{position:static}aside{padding-top:68px}nav button{padding-block:7px;min-height:36px}}
+.wlayout{display:grid;grid-template-columns:minmax(230px,29%) minmax(0,1fr);gap:16px;align-items:start}
+.wrail{padding:16px}.wrail h2{margin-bottom:3px}.wrail .big{font-size:27px}
+.wlist{display:grid;gap:8px;max-height:clamp(245px,56vh,670px);overflow:auto;padding:3px;margin:13px -3px}
+.witem{display:flex;gap:12px;align-items:center;min-width:0;text-align:left;background:#0c1926;color:#e4eef6;padding:13px 10px;border:1px solid #273d50;border-radius:14px;line-height:1.4}
+.witem.pick{border-color:#69dfc2;background:linear-gradient(118deg,#1c4546,#142c39)}
+.witem small{font-weight:400;margin-top:4px}.witem canvas{width:46px;height:46px;flex-shrink:0}.witem span{overflow-wrap:anywhere}
+.wstage{background:radial-gradient(ellipse at 48% 36%,#30495d,#132536 53%,#0b1825 87%);position:relative;overflow:hidden;padding:19px}
+.wstage h2{font-size:clamp(20px,2.3vw,30px);margin:4px 0;line-height:1.2;overflow-wrap:anywhere}
+.wstage .cap{color:#83e5cd}.wstage .row{gap:7px}
+#wmodel{cursor:grab;display:block;touch-action:none;height:clamp(270px,41vh,490px);width:100%;outline-offset:-4px}
+#wmodel:active{cursor:grabbing}.wscene{position:relative}
+.wscene>button{position:absolute;top:46%;border-radius:50%;width:42px;height:42px;font-size:23px;line-height:17px;padding:0;background:#0d1b28ac;border:1px solid #456074;color:#e1f2ff}
+.wscene>button:last-child{right:0}.wscene>button:first-child{left:0}
+.wtools{display:flex;gap:7px;justify-content:center;flex-wrap:wrap}.wtools button,.wmode button{padding:9px 13px;min-height:36px}
+.wmode{display:flex;gap:5px}.wfoot{text-align:center;margin:10px 0 0}
+.wstage .stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.wstage .stat b{font-size:clamp(16px,1.45vw,22px)}
+@media(max-width:820px){.wlayout{display:flex;flex-direction:column-reverse}.wrail,.wstage{width:100%}.wlist{display:flex;overflow-x:auto}.witem{min-width:225px}.wstage{padding:12px}.wscene>button{width:34px;height:34px;min-height:34px}.wstage .stat{padding:9px}.wstage .stat b{font-size:15px}.wtools button{font-size:13px}.wstage .stats{gap:5px}}
+.buybox{background:linear-gradient(114deg,#183647,#10232e);border-left:4px solid var(--mint)}.buybox p{color:#d4e3ef;font-size:15px;max-width:800px}#signalReport .stat b{font-size:18px}
+@media(min-width:990px) and (max-height:755px){#sync{position:static}aside{padding-top:68px}nav button{padding-block:7px;min-height:35px}}
+</style></head><body><header><strong>Silver Vault <em>PRO</em></strong><button id=refresh onclick="refresh()">↻ Update prices</button></header>
+<aside><nav id=tabs></nav></aside><main><small id=sync>Local vault · Windows</small><div id=status></div><div id=app></div></main><div role=status id=msg></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), native=!!window.SCRIPTABLE,key='vaultPro1',day=(d=new Date)=>new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10),N=['American Silver Eagle','Canadian Maple Leaf','Generic round','Silver bar','Other bullion'],dealers=['SD Bullion','JM Bullion','APMEX','Monument Metals','Bullion Exchanges','Local shop'],urls=['sdbullion.com','jmbullion.com','apmex.com','monumentmetals.com','bullionexchanges.com','findbullionprices.com'],tabs=['Overview','Holdings','Market','Deals','Alerts','Backtest','Forecast','Data','Wallet','Buy Signal'],inds=['US dollar index','Fed funds rate','10Y real yield','CPI inflation','Solar demand','Electronics demand','Mine production','COMEX inventory','ETF holdings'],links=['https://finance.yahoo.com/quote/DX-Y.NYB/',...['FEDFUNDS','DFII10','CPIAUCSL'].map(x=>'https://fred.stlouisfed.org/series/'+x),...Array(3).fill('https://silverinstitute.org/'), 'https://www.cmegroup.com/markets/metals/precious/silver.html','https://www.ishares.com/us/products/239855/ishares-silver-trust-fund'];
+const defaults=()=>({version:1,lots:[],sales:[],quotes:[],hist:[],spots:[],ind:[],s:0,g:0,time:'',source:'',goal:1,budget:0,other:0,limits:[0,0,0,0,0,0],enabled:false,seen:[],auto:false});
+let D=defaults(),page=0,edit=-1,range=365,series=0,noticeTimer,busy=false,queue=[],listener,sessionOnly=false;
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),num=(x,n=2)=>Number.isFinite(x)?x.toLocaleString('en-US',{maximumFractionDigits:n}):'—',usd=x=>Number.isFinite(x)?x.toLocaleString('en-US',{style:'currency',currency:'USD'}):'—',pct=x=>num(x)==='—'?'—':num(x)+'%',avg=a=>a.reduce((s,x)=>s+x,0)/a.length,sum=(a,f)=>a.reduce((s,x)=>s+f(x),0),wt=x=>x.q*x.w,cost=x=>x.c==null?NaN:x.q*x.c+x.f,stat=(l,v,n='')=>'<div class=stat><small>'+l+'</small><b>'+v+'</b><small>'+n+'</small></div>',stats=(...a)=>'<div class=stats>'+a.join('')+'</div>',card=(t,s)=>'<section><h2>'+t+'</h2>'+s+'</section>',note=x=>'<p>'+x+'</p>',btn=(t,fn,c='')=>'<button class="'+c+'" onclick="'+fn+'">'+t+'</button>',row=(x,y)=>'<div class="row line"><div>'+x+'</div><div>'+y+'</div></div>',bar=(a,b)=>'<progress max="'+b+'" value="'+Math.max(0,a)+'"></progress>',table=(h,a)=>'<div class=scroll><table><thead><tr>'+h.split('|').map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+a.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>',grid=(a,b)=>'<div class=grid><div>'+a+'</div><div>'+b+'</div></div>',ext=(text,url)=>'<a target=_blank rel=noopener href="'+url+'">'+text+' ↗</a>';
+function field(id,l,v='',type='number',attrs=''){return '<label>'+l+'<input id="'+id+'" type="'+type+'" value="'+esc(v)+'" '+(type==='number'?'step=any ':'')+attrs+'></label>'}
+const pos=(id,l,v)=>field(id,l,v,'number','required min=0.000001'),zero=(id,l,v=0)=>field(id,l,v,'number','required min=0'),sel=(id,l,a,i=0)=>'<label>'+l+'<select id='+id+'>'+a.map((v,j)=>'<option value="'+j+'" '+(i==j?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>',form=(fn,body,title)=>'<form onsubmit="event.preventDefault();'+fn+'"><div class=fields>'+body+'</div><button class=primary>'+title+'</button></form>',v=id=>$(id).value.trim(),n=id=>v(id)===''?null:+v(id);
+function toast(s){$('msg').textContent=s;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('msg').textContent='',4600)}
+function send(m){if(listener){let f=listener;listener=null;f(JSON.stringify(m))}else queue.push(JSON.stringify(m))}
+function receive(f){if(queue.length)f(queue.shift());else listener=f}
+
+function go(i){page=i;edit=-1;render();scrollTo(0,0);$('tabs').children[i].scrollIntoView({block:'nearest',inline:'center'})}
+let epoch=0,attempt=0,errors=['',''],lastCheck=0
+function when(t){let d=new Date(t);return isFinite(+d)?d.toLocaleString():'time unknown'}
+function statusLine(){
+ let text=(sessionOnly?'<span class=warn>Save unavailable · export your data</span> · ':'')+(D.auto?'Auto · 60 s':'Manual · '+btn('Resume live prices','resume()'))+(busy?' · Updating…':lastCheck?' · Last check '+new Date(lastCheck).toLocaleTimeString():'')
+ let block=(name,p,t,source,err)=>{
+ let stale=err||!isFinite(Date.parse(t))||Date.now()-Date.parse(t)>900000
+ return '<div class=stat><small>'+name+' · USD / oz</small><b class="'+(stale?'warn':'good')+'">'+(p?usd(p):busy?'Checking…':'Unavailable')+'</b><small>'+(p?(err?'Saved · ':stale?'Older quote · ':'')+esc(source)+' · '+when(t):'')+'</small>'+(err?'<small class=warn>'+esc(err)+'</small>':'')+'</div>'
+ }
+ $('status').innerHTML=text+'<div class="fields" style="margin-top:10px">'+block('Silver',D.s,D.time,D.source,errors[0])+block('Gold',D.g,D.goldTime||D.time,D.goldSource||D.source,errors[1])+'</div>'
+}
+function resume(){D.auto=true;save();refresh()}
+function parseQuote(x,raw,source){
+ let p=Number(x),t=typeof raw==='number'?(raw<1e11?raw*1000:raw):Date.parse(raw)
+ if(!Number.isFinite(p)||p<=0)throw Error('invalid price')
+ if(!Number.isFinite(t)||t<=0||t>Date.now()+300000){t=Date.now();source+=' · retrieved'}
+ return {p,t:new Date(t).toISOString(),source}
+}
+async function getPrice(i){
+ let controller=new AbortController(),tid=setTimeout(()=>controller.abort(),9500)
+ try{
+ let r=await fetch(i<2?'https://api.gold-api.com/price/'+(i?'XAU':'XAG'):root+'feed'+(i===2?8:i-3),{cache:'no-store',signal:controller.signal,referrerPolicy:'no-referrer'})
+ if(!r.ok)throw Error('HTTP '+r.status)
+ let a=await r.json()
+ if(a?.errorCode)throw Error((a.http?'HTTP ':'Windows ')+a.errorCode)
+ if(!a)throw Error('no data')
+ if(i===2)return a
+ return parseQuote(a.price,a.updatedAt,'Gold API')
+ }finally{clearTimeout(tid)}
+}
+function accept(i,q){
+ if(!i){
+ D.s=q.p;D.time=q.t;D.source=q.source
+ let d=day(new Date(q.t)),pair=D.g&&day(new Date(D.goldTime||D.time))===d?D.g:null
+ D.spots=D.spots.filter(x=>x[0]!==d);D.spots.push([d,q.p,pair,null]);D.spots.sort((a,b)=>a[0].localeCompare(b[0]))
+ }else{
+ D.g=q.p;D.goldTime=q.t;D.goldSource=q.source
+ let a=D.spots.find(x=>x[0]===day(new Date(q.t)));if(a)a[2]=q.p
+ }
+ errors[i]=''
+ statusLine();if(page===0)render()
+ if(page===2&&$('plot'))bindChart()
+}
+async function refresh(){
+ if(busy)return
+ let id=++epoch;busy=true;statusLine()
+ let backup,ok=false
+ await Promise.all([0,1].map(async i=>{
+ let q,primaryError=''
+ try{q=await Promise.any([getPrice(i),getPrice(i+3)])}catch(e){primaryError=e.errors?.[1]?.message||'connection failed'}
+ if(!q){
+ try{
+ let b=await (backup||(backup=getPrice(2))),item=b.items[0]
+ q=parseQuote(i?item.xauPrice:item.xagPrice,b.ts||b.date,'GoldPrice.org')
+ }catch(e){if(id===epoch)errors[i]='Gold API · '+primaryError+' / backup · '+e.message}
+ }
+ if(id!==epoch||!q)return
+ let prior=i?D.goldTime:D.time
+ if(prior&&Date.parse(q.t)<Date.parse(prior)&&(i?D.goldSource:D.source)!=='Manual'){errors[i]='Feed returned an older quote';return}
+ accept(i,q);ok=true
+ }))
+ if(id!==epoch)return
+ lastCheck=Date.now();busy=false;if(page===8)walletValues();if(page===9)repaintSignal()
+ if(ok){recordSample();if(D.enabled&&!errors[0])check();else save()}
+ statusLine();if(page===0)render();if(page===2)bindChart()
+}
+function manual(){epoch++;busy=false;errors=['',''];lastCheck=0;D.auto=false;D.goldSource='Manual';D.goldTime=new Date().toISOString();spot(n('ag'),n('au')||0,D.goldTime,'Manual');render()}
+function render(){
+ cancelAnimationFrame(walletState.frame);walletState.stamp=0;walletState.drag=null
+ document.body.classList.toggle('inWallet',page===8)
+ $('tabs').innerHTML=tabs.map((t,i)=>btn(t,'go('+i+')',page===i?'active':'')).join('');statusLine();
+ document.querySelector('header').dataset.page=tabs[page];
+ Array.from($('tabs').children).forEach((b,i)=>{b.dataset.symbol=['◫','▤','⌁','⇄','◎','◷','◇','▥','◉','↗'][i];b.title='Alt + '+((i+1)%10)});
+ $('app').innerHTML=[overview,holdings,market,deals,alerts,backtest,forecast,dataPage,wallet,signalPage][page]();if(page===8)mountWallet();if(page===9)mountSignal();
+ if(page===2){bindChart();onMarket()}
+}
+function price(k,w,buy=false){
+ const a=D.quotes.filter(x=>x.k===k&&x.w===w&&x.date===day()&&x[buy?'ask':'bid']>0);
+ return a.length?(buy?Math.min(...a.map(x=>x.ask+x.inFee/x.q)):Math.max(...a.map(x=>x.bid-x.outFee/x.q))):NaN
+}
+function totals(){let oz=sum(D.lots,wt),paid=sum(D.lots,cost),liq=sum(D.lots,x=>x.q*price(x.k,x.w)),ret=sum(D.lots,x=>x.q*price(x.k,x.w,true));return {oz,paid,liq,ret,melt:oz*(D.s||NaN),roi:paid?(liq/paid-1)*100:NaN}}
+function coins(){return '<svg viewBox="0 0 240 170" aria-hidden="true"><defs><linearGradient id="edge"><stop stop-color="#47647b"/><stop offset=".25" stop-color="#e7f4ff"/><stop offset=".55" stop-color="#718fa7"/><stop offset=".84" stop-color="#abc6d6"/><stop offset="1" stop-color="#43536a"/></linearGradient><linearGradient id="face" x2="1" y2="1"><stop stop-color="#859fb6"/><stop offset=".48" stop-color="#f4fcff"/><stop offset="1" stop-color="#7c95ac"/></linearGradient></defs>'+[[141,110,8],[81,136,4]].map(([x,y,c])=>Array.from({length:c},(_,i)=>'<g transform="translate('+x+','+(y-i*10)+')"><path d="M-68 0v8a68 22 0 0 0 136 0v-8" fill="url(#edge)" stroke="#43596a"/><ellipse rx="68" ry="22" fill="url(#face)" stroke="#e6f4ff"/><ellipse rx="60" ry="18" fill="none" stroke="#627e94" stroke-dasharray="2 2"/><text text-anchor="middle" y="10" transform="scale(1 .6)" font-size="34" font-family="Georgia" fill="#56738a">Ag</text></g>').join('')).join('')+'</svg>'}
+function plan(){
+ let a=metrics(),delta=100*(a.last/a.ma(30)-1),k=delta<=-15?100:delta<=-10?50:delta<=-5?25:0;
+ return note(isFinite(delta)?'Latest silver close vs 30-session mean · '+pct(delta)+' as of '+a.h.at(-1)[0]+'. '+(delta>15?'Illustrative rule pauses special deals.':k?'Illustrative dip rule flags '+k+'% of the accumulated reserve for review.':'No dip threshold reached.'):'Load 30 closes to monitor the illustrative 5%, 10% and 15% dip rules.')+note(D.g&&D.s?'Gold / silver · '+num(D.g/D.s)+' · '+(D.g/D.s>=100?'High ratio, review silver':D.g/D.s>=85?'Silver accumulation zone':D.g/D.s>=65?'Monitor':D.g/D.s>=50?'Review partial conversion':'Review gold conversion')+'. Example thresholds only. No trades are placed.':'')
+}
+function overview(){
+ let {oz,paid,liq,ret,melt,roi}=totals(),missing=D.lots.filter(x=>x.c==null).length;
+ return '<div class=hero>'+coins()+'<div class=cap>Physical silver</div><div class=big>'+num(oz,4)+' <span style="font-size:22px">troy oz</span></div><div>'+num(oz*31.1034768)+' g · '+num(sum(D.lots,x=>x.q))+' pieces</div><br><div class=row><b>'+pct(100*oz/D.goal)+' of '+num(D.goal)+' oz</b><small>'+num(Math.max(D.goal-oz,0))+' oz to go</small></div>'+bar(oz,D.goal)+'</div>'+
+ '<div id=signalSummary>'+signalHeader(evaluateBuy(),true)+'</div>'+stats(stat('Melt value',D.s?usd(melt):'Awaiting spot','Silver spot × '+num(oz)+' oz'),stat('Gain at spot',missing?'Add costs':D.s?usd(melt-paid):'Awaiting spot','Before selling costs'),stat('Net liquidation',isFinite(liq)?usd(liq):'Add bids','Best bids today'),stat('Replacement',isFinite(ret)?usd(ret):'Add asks','Best asks today'),stat('Net gain / loss',missing?'Add costs':isFinite(liq)?usd(liq-paid):'Add bids',isFinite(roi)?pct(roi)+' return':'After selling costs'))+
+ grid(card('Your stack',N.map((name,k)=>{let a=sum(D.lots.filter(x=>x.k===k),wt);return a?row('<b>'+name+'</b>'+(k===2?'<small>Includes generic bullion</small>':''),num(a,4)+' oz · '+pct(a/oz*100)+(D.s?'<small>At spot '+usd(a*D.s)+'</small>':''))+bar(a,oz):''}).join('')+btn('Open 3D wallet','go(8)','primary')+' '+btn('Manage holdings','go(1)')),
+ card('Cost & returns',stats(stat('Open cost',missing?'Add costs':usd(paid)),stat('Cost / oz',missing?'Add costs':usd(paid/oz)),stat('Realized profit',usd(sum(D.sales,x=>x.net-x.basis))),stat('Gold / silver',num(D.g&&D.s?D.g/D.s:NaN)))+ (missing?row(missing+' lots need a cost',btn('Enter costs','go(1)')):'')+(!isFinite(liq)||!isFinite(ret)?row('Add today’s dealer quotes',btn('Compare','go(3)')):'')+note('Estimates use matching product and weight. Fees scale at the quoted quantity. All returns are before tax.')))+
+ card('Spot scenarios · melt only',D.s?table('Change|Spot / oz|Stack|Change in value',[-25,-10,0,10,25,50].map(x=>[pct(x),usd(D.s*(1+x/100)),usd(melt*(1+x/100)),usd(melt*x/100)])):btn('Set spot prices','go(2)'))+
+ card('Accumulation plan',stats(...[.6,.3,.1].map((x,i)=>stat(['Regular purchases','Dip reserve','Special deals'][i],usd(x*D.budget))))+note('Illustrative 60 / 30 / 10 monthly split. Adjust your budget and goal in Data.')+plan()+btn('Model outcomes','go(6)'))}
+function holdings(){
+ let x=D.lots[edit]||{k:0,w:1,q:1,c:null,f:0,y:'',name:'',d:day()};
+ return grid(card(edit<0?'Add a purchase':'Edit lot '+(edit+1),note('Use separate lots for different prices. Leave unknown costs blank. Enter the fine silver weight per piece.')+form('setLot()',sel('kind','Product',N,x.k)+field('name','Label',x.name,'text')+pos('qty','Pieces',x.q)+pos('weight','Fine oz each',x.w)+field('cost','USD per piece',x.c,'number','min=0')+zero('fee','Total fees USD',x.f)+field('date','Purchase date',x.d,'date','max='+day())+field('year','Mint year',x.y,'text','pattern="[0-9]{4}"'),edit<0?'Add lot':'Save changes')+(edit>=0?'<br>'+btn('Cancel','go(1)')+' '+btn('Delete lot','removeLot()','bad'):'')+
+ (edit>=0?card('Record a sale',form('sell()',pos('sold','Pieces sold',x.q)+pos('sale','USD each','')+zero('sf','Total fees')+field('sd','Sale date',day(),'date','required max='+day()),'Record sale')):'')),
+ card('Open lots',D.lots.map((a,i)=>row('<b>'+esc(a.name||N[a.k])+' '+esc(a.y)+'</b><small>'+N[a.k]+' · '+a.q+' × '+num(a.w,4)+' oz<br>'+esc(a.d||'Undated')+' · '+(a.c==null?'Cost unknown':usd(cost(a))+' paid')+'</small>',btn('Edit / sell','edit='+i+';render();scrollTo(0,0)'))).join('')||note('No open lots.'))+
+ card('Sales',D.sales.map((x,i)=>row(esc(x.date)+' · '+esc(x.lot.name||N[x.lot.k])+' × '+x.lot.q+'<small>Net '+usd(x.net)+' · Profit '+usd(x.net-x.basis)+'</small>',btn('Undo','undo('+i+')'))).join('')||note('Sales and realized gains will appear here.')))}
+function setLot(){let x={k:n('kind'),q:n('qty'),w:n('weight'),c:n('cost'),f:n('fee'),d:v('date'),name:v('name'),y:v('year')};if(!Number.isInteger(x.q)||(x.k<2&&x.w!==1))return toast('Use whole pieces and 1 oz for Eagles or Maples.');D.lots[edit<0?D.lots.length:edit]=x;commit(1)}
+function commit(i=page){go(i);if(D.enabled)check();else save()}
+function removeLot(){if(confirm('Remove this lot without recording a sale?')){D.lots.splice(edit,1);commit()}}
+function sell(){let x=D.lots[edit],q=n('sold');if(x.c==null||!Number.isInteger(q)||q>x.q||v('sd')<x.d)return toast('Save the original cost first and check quantity and dates.');let lot={...x,q,f:x.f*q/x.q};D.sales.push({lot,date:v('sd'),basis:cost(lot),net:q*n('sale')-n('sf')});x.q-=q;x.f-=lot.f;if(!x.q)D.lots.splice(edit,1);commit()}
+function undo(i){let x=D.sales.splice(i,1)[0];D.lots.push(x.lot);commit()}
+function historyRows(){return D.hist.length?D.hist:D.spots}
+function metrics(){
+ let h=historyRows(),p=h.map(x=>x[1]),r=p.slice(1).map((x,i)=>Math.log(x/p[i])),a=r.slice(-30),diff=p.slice(1).map((x,i)=>x-p[i]).slice(-14),up=sum(diff,x=>Math.max(x,0)),down=sum(diff,x=>Math.max(-x,0)),last=p.at(-1);
+ return {h,p,last,ma:k=>p.length>=k?avg(p.slice(-k)):NaN,vol:a.length===30?Math.sqrt(avg(a.map(x=>(x-avg(a))**2))*252)*100:NaN,rsi:diff.length===14?up+down?100*up/(up+down):50:NaN}}
+function market(){
+ return card('Silver spot · last 24 hours','<canvas id=liveChart style="height:151px" hidden></canvas><small id=liveCaption></small>'+note('One observation per successful minute while open. Times show when your PC checked the feed.')+btn('Check prices','refresh()'))+
+ card('Daily market data','<p id=historyStatus>'+esc(historyMessage||'Daily prices and spot quotes use separate feeds.')+'</p>'+btn('Refresh history','fetchHistory()')+' '+btn('Import CSV','go(7)'))+'<div id=dailyPanel>'+dailyPanel()+'</div>'+manualPanel()
+}
+function dailyPanel(){
+ let {h,p,last,ma,vol,rsi}=metrics();
+ return card('Price history',note(D.hist.length?esc(D.histSource)+' · '+h[0][0]+' – '+h.at(-1)[0]:'Daily spot observations saved on this device.')+
+ '<div class=row>'+sel('series','Series',['Silver','Gold','Gold / silver','S&P 500 benchmark','Today’s ounces × past silver'],series)+'<div>'+[30,90,365,1826,3653,99999].map((x,i)=>btn(['1M','3M','1Y','5Y','10Y','All'][i],'range='+x+';updateCharts()',x===range?'primary':'')).join(' ')+'</div></div><canvas id=plot></canvas><small id=cursor></small>'+btn('Manage history','go(7)'))+
+ (p.length<2?note('Daily indicators appear as price history becomes available.'):card('Silver indicators',stats(...[7,30,50,200].map(k=>stat(k+'-session mean',usd(ma(k)))),stat('RSI · simple 14',num(rsi)),stat('30-session volatility',pct(vol),'Annualized'),stat('From high',pct(100*(last/Math.max(...p)-1))),stat('From low',pct(100*(last/Math.min(...p)-1))))+note('Based on loaded closes across the full period. Volatility assumes 252 sessions per year. Gaps can distort these measures.')))}
+function manualPanel(){return card('Manual spot prices',form('manual()',pos('ag','Silver USD / oz',D.s||'')+field('au','Gold USD / oz',D.g||'','number','min=0.01'),'Save & pause auto updates')+note('Automatic updates try Gold API and a backup source. Resume at the top of any screen.'))+
+ card('Economic watchlist',note('Record readings from the linked sources. The change compares the last two entries. This app can retrieve Fed funds, real yields and year-over-year CPI.')+btn('Refresh FRED series','macro()')+table('Source|Reading|Change|As of',inds.map((t,i)=>{let a=D.ind.filter(x=>x.i===i).sort((a,b)=>a.d.localeCompare(b.d)),x=a.at(-1),y=a.at(-2);return [ext(t,links[i]),x?num(x.v,4)+' '+esc(x.u):'—',x&&y&&x.u===y.u?num(x.v-y.v,4):'—',x?.d||'—']}))+
+ form('indicator()',sel('ii','Indicator',inds)+field('iv','Reading','','number','required')+field('iu','Unit e.g. % or Moz','','text','required')+field('idate','As of',day(),'date','required max='+day()),'Save reading'))}
+function macroReady(rows){
+ if(!rows?.length)return toast('No economic data received. Use the source links below.')
+ for(let x of rows){if(dateOK(x.d)&&Number.isFinite(x.v)){D.ind=D.ind.filter(y=>y.i!==x.i||y.d!==x.d);D.ind.push(x)}}
+ save();if(page===2&&!document.activeElement.matches('input,select,textarea'))render();toast('Updated '+new Set(rows.map(r=>r.i)).size+' economic series')
+}
+
+function indicator(){let i=n('ii'),d=v('idate');D.ind=D.ind.filter(x=>x.i!==i||x.d!==d);D.ind.push({i,d,v:n('iv'),u:v('iu')});commit()}
+function draw(){totalsOz=sum(D.lots,wt);
+ let h=historyRows(),end=Date.parse(h.at(-1)?.[0]),a=h.filter(x=>end-Date.parse(x[0])<=range*864e5).map(x=>[x[0],[x[1],x[2],x[2]/x[1],x[3],totalsOz*x[1]][series]]).filter(x=>x[1]>0);
+ let c=$('plot'),w=c.clientWidth,H=240,z=c.getContext('2d');c.width=w*2;c.height=H*2;z.scale(2,2);z.font='12px system-ui';z.fillStyle='#abc1d2';$('cursor').textContent='';
+ c.hidden=a.length<2;if(a.length<2){$('cursor').textContent=a.length?'One daily reading · '+a[0][0]+' · '+num(a[0][1]):'No daily readings for this series yet.';return}
+ let p=a.map(x=>x[1]),lo=Math.min(...p),hi=Math.max(...p),X=i=>5+(w-86)*i/(p.length-1),Y=x=>205-180*(x-lo)/(hi-lo||1);
+ for(let i=0;i<=4;i++){let y=25+45*i;z.fillText(num(hi-i*(hi-lo)/4),w-75,y+4);z.fillStyle='#26394a';z.fillRect(0,y,w-80,1);z.fillStyle='#abc1d2'}
+ z.fillText(a[0][0],2,230);z.fillText(a.at(-1)[0],w-138,230);
+ z.beginPath();p.forEach((x,i)=>z.lineTo(X(i),Y(x)));z.strokeStyle='#70e5c5';z.lineWidth=2;z.stroke();z.lineTo(X(p.length-1),205);z.lineTo(5,205);let g=z.createLinearGradient(0,25,0,210);g.addColorStop(0,'#70e5c550');g.addColorStop(1,'#70e5c500');z.fillStyle=g;z.fill();
+ function inspect(i){$('cursor').textContent=a[i][0]+'  ·  '+num(p[i])+'  ·  '+pct(100*(p[i]/p[0]-1))+' since start'}
+ c.onpointermove=e=>inspect(Math.max(0,Math.min(p.length-1,Math.round((e.offsetX-5)*(p.length-1)/(w-86)))));inspect(p.length-1)
+}
+let totalsOz=0;
+function spot(s,g,t,source){if(!(s>0&&Number.isFinite(s)&&Number.isFinite(g)&&g>=0&&isFinite(Date.parse(t))))return toast('Invalid quote.');Object.assign(D,{s,g,time:t,source});let d=day(new Date(t));D.spots=D.spots.filter(x=>x[0]!==d);D.spots.push([d,s,g||null,null]);D.spots.sort((a,b)=>a[0].localeCompare(b[0]));save();statusLine();if(page===0)render();check()}
+function deals(){
+ return card('Compare dealer offers',note('Open a dealer, then enter its quoted prices for your quantity. Include payment costs, shipping and applicable taxes. Prices are entered manually.')+urls.map((x,i)=>ext(i===5?'FindBullionPrices':dealers[i],'https://'+x)).join(' ')+
+ form('addQuote()',field('shop','Dealer / local shop','','text','required list=shops')+'<datalist id=shops>'+dealers.map(x=>'<option>'+x+'</option>').join('')+'</datalist>'+sel('qk','Product',N)+pos('qw','Fine oz each',1)+pos('qq','Number of pieces',1)+field('ask','Ask per piece USD','','number','min=0.01')+field('bid','Buyback per piece USD','','number','min=0.01')+zero('inFee','Total buying costs')+zero('outFee','Total selling costs')+field('qd','Quote date',day(),'date','required max='+day())+field('qs','Spot then USD / oz',D.s||'','number','min=0.01'),'Save dealer quote'))+
+ card('Quote book','<details><summary>Import dealer quotes in bulk</summary><p>One row per offer. Product codes are eagle, maple, generic, bar and other. Use YYYY-MM-DD. No commas in dealer names.</p><textarea id=offers placeholder="dealer,type,oz,quantity,ask,bid,buyFees,sellFees,date,spot"></textarea>'+btn('Add CSV rows','bulkQuotes()')+'</details>'+note('Ranked by delivered cost per ounce. Only today’s quotes affect valuations. Delete superseded quotes.')+table('Dealer|Product|Date|Pieces × oz|All-in / oz|Net bid / oz|Premium|',D.quotes.map((x,i)=>({...x,i})).sort((a,b)=>(unit(a)||Infinity)-(unit(b)||Infinity)).map(x=>[esc(x.shop),N[x.k],x.date,x.q+' × '+x.w,usd(unit(x)),usd(net(x)),pct(100*(unit(x)/x.s-1)),btn('Remove','dropQuote('+x.i+')')])))+
+ card('Purchase calculator',note('Choose a quote with an ask. Assumes today’s best matching net bid keeps a constant dollar spread to spot. Maximum delivered cost uses your target return.')+form('calc()',sel('offer','Offer',D.quotes.map(x=>x.shop+' · '+N[x.k]+' · '+usd(unit(x))+'/oz'))+pos('future','Future spot USD / oz',D.s||'')+zero('target','Target return %',10),'Evaluate offer')+'<div id=result></div>')}
+const unit=x=>x.ask?(x.ask+x.inFee/x.q)/x.w:NaN,net=x=>x.bid?(x.bid-x.outFee/x.q)/x.w:NaN;
+function addQuote(){let x={shop:v('shop'),date:v('qd'),k:n('qk'),w:n('qw'),q:n('qq'),ask:n('ask'),bid:n('bid'),inFee:n('inFee'),outFee:n('outFee'),s:n('qs')};if(!Number.isInteger(x.q)||(!x.ask&&!x.bid)||(x.k<2&&x.w!==1)||!x.shop)return toast('Check quantity, weight, dealer and quote.');D.quotes.unshift(x);commit()}
+function dropQuote(i){D.quotes.splice(i,1);commit()}
+function bulkQuotes(){
+ try{
+ let rows=v('offers').split(/\r?\n/).filter(s=>s.trim()).map(s=>s.split(',').map(t=>t.trim()))
+ if(/^dealer$/i.test(rows[0][0]))rows.shift()
+ let quotes=rows.map(([shop,type,w,q,ask,bid,buy,sell,date,s])=>{
+ let k=['eagle','maple','generic','bar','other'].indexOf(type.toLowerCase())
+ let x={shop,k,w:+w,q:+q,ask:ask?+ask:null,bid:bid?+bid:null,inFee:+buy,outFee:+sell,date,s:s?+s:null}
+ if(!shop||(!x.ask&&!x.bid)||date>day()||(k<2&&+w!==1))throw Error()
+ return x})
+ if(!quotes.length)throw Error()
+ D=validate({...D,quotes:[...quotes,...D.quotes]});commit();toast(quotes.length+' offers added')
+ }catch{toast('Check CSV columns, dates and numeric values. No changes made.')}
+}
+function calc(){let x=D.quotes[n('offer')];if(!x?.ask||!D.s)return toast('Set silver spot and choose an ask first.');let a=unit(x),b=price(x.k,x.w)/x.w,p=D.quotes.filter(y=>y.k===x.k&&y.w===x.w&&y.s&&y.ask&&y.date<x.date).map(y=>100*(unit(y)/y.s-1)),f=n('future')+b-D.s;
+ $('result').innerHTML=stats(stat('Premium',pct(x.s?100*(a/x.s-1):NaN)),stat('Past mean premium',pct(avg(p)),p.length+' earlier offers'),stat('Immediate net sale',usd(b*x.w*x.q)),stat('Break-even spot',usd(D.s+a-b)),stat('Required spot rise',pct(100*(a-b)/D.s)),stat('Max delivered / oz',usd(f/(1+n('target')/100))),stat('Best ask / oz',usd(price(x.k,x.w,true)/x.w)),stat('Scenario profit',usd((f-a)*x.w*x.q)))+(!isFinite(b)?note('Add a matching bid dated today to unlock exit estimates.'):'')}
+function signals(){
+ let {liq,roi}=totals(),l=D.limits,h=D.spots,old=h.filter(x=>Date.parse(x[0])<=Date.parse(day())-7*864e5).at(-1),out=[];
+ if(old&&day(new Date(D.time))===day()&&Date.parse(day())-Date.parse(old[0])<=10*864e5&&D.s&&D.s<=old[1]*(1-l[0]/100))out.push('Silver down '+pct(100*(1-D.s/old[1]))+' since '+old[0]);
+ if(!errors[1]&&D.s&&D.g&&D.g/D.s>=l[1])out.push('Gold / silver ratio reached '+num(D.g/D.s));
+ if(roi>=l[2])out.push('Open return reached '+pct(roi));
+ if(D.other&&100*liq/(liq+D.other)>l[3])out.push('Silver above allocation limit');
+ if(l[4]&&D.quotes.some(x=>x.date===day()&&unit(x)<=l[4]))out.push('Delivered offer within target cost');
+ if(l[5]&&D.s>=l[5])out.push('Silver reached spot target');
+ let a=D.quotes.filter(x=>x.k===0&&x.s&&x.ask&&Date.parse(day())-Date.parse(x.date)<=90*864e5),m=x=>unit(x)-x.s;
+ if(a.some(x=>x.date<day())&&a.some(x=>x.date===day()&&m(x)<=Math.min(...a.map(m))))out.push('Eagle premium at recorded 90-day low');return out
+}
+function check(){if(!D.enabled)return;let a=signals(),fresh=a.filter(x=>!D.seen.includes(day()+x.split(' reached')[0].split(' down')[0]));D.seen=a.map(x=>day()+x.split(' reached')[0].split(' down')[0]);save();if(fresh.length){let body=fresh.join(' · ');toast(body);if(native)send({op:'alert',body});else if(window.Notification?.permission==='granted'){try{if(navigator.serviceWorker?.controller)navigator.serviceWorker.ready.then(r=>r.showNotification('Silver Vault Pro',{body}));else new Notification('Silver Vault Pro',{body})}catch{}}}}
+function alerts(){return card('Active conditions',signals().map(x=>row('<b class=good>'+x+'</b>','●')).join('')||note('No triggered conditions among the available readings.'))+
+ card('Alert rules',note('Evaluated on updates while open. The 7-day change uses the nearest earlier saved spot. The Eagle low uses recorded quotes only. Add other assets in Data for allocation alerts. Zero disables the last two targets.')+form('rules()',D.limits.map((x,i)=>zero('lim'+i,['7-day drop %','Gold / silver ≥','Open return %','Allocation limit %','Max cost USD / oz','Silver spot ≥ USD'][i],x)).join('')+sel('on','Notifications',['Off','On'],+D.enabled),'Save rules')+note('Browser or iOS permissions may be required. Alerts also appear in the app.'))}
+function rules(){D.limits=D.limits.map((_,i)=>n('lim'+i));D.enabled=!!n('on');D.seen=[];if(D.enabled&&!native&&window.Notification)Notification.requestPermission().catch(()=>{});commit()}
+function backtest(){return card('Strategy comparison',note('Use daily silver, gold and S&P 500 total return closes in Data. Monthly deposits enter on the first available session. Signals use prior closes. Each run compares the same deposits and starting cash of zero.')+
+ form('simulate()',sel('years','Window',['5 years','10 years','20 years','All available'])+sel('split','Sample',['Full period','First 70%','Final 30% holdout'])+pos('cash','Monthly USD',D.budget)+zero('premium','Silver buy cost %',6)+zero('exit','Silver sale cost %',3)+zero('goldcost','Gold each way %',2)+zero('low','Low-cost offer %',3)+zero('dip','Dip vs 30-day %',5)+pos('ratioL','Rotate to gold below',50)+pos('ratioH','Rotate to silver above',90),'Run comparison')+'<div id=sim></div>')+
+ card('Model rules',note('Monthly buys immediately. Dip waits for the specified drop below the 30-session mean. Trend buys below the 200-session mean. Rotation swaps all metal at the two ratio thresholds. Low premium uses the cheaper assumed offer every month. Hybrid invests 60% at the low premium monthly and deploys reserves on dips. The benchmark buys fractional index units with no fees.')+note('Silver purchases use whole ounces. Gold is fractional. Cash earns zero. The fee model includes assumed buying premiums and sale discounts, excluding tax and storage. Compare the lower-cost strategy only if those offers are realistic. Drawdown and annualized performance use deposit-adjusted daily returns. A holdout is useful only if left untouched during tuning.'))}
+function simulate(){
+ let a=historyRows(),yrs=[5,10,20,0][n('years')],split=n('split'),cash=n('cash'),pr=n('premium')/100,fee=n('exit')/100,gf=n('goldcost')/100,low=n('low')/100,dip=n('dip')/100,L=n('ratioL'),H=n('ratioH');
+ if(fee>=1||gf>=1||H<=L||dip>=1)return toast('Check costs, dip and ratio thresholds.');
+ if(a.length<40)return toast('Load daily history in Data first.');
+ let end=Date.parse(a.at(-1)[0]),start=yrs?end-yrs*365.25*864e5:Date.parse(a[0][0]),rows=a.filter(x=>Date.parse(x[0])>=start),cut=Math.floor(rows.length*.7);
+ if(yrs&&Date.parse(a[0][0])>start+7*864e5)return toast('Insufficient history. Select All available.');
+ if(yrs){let last=new Date(end),first=new Date(Date.UTC(last.getUTCFullYear()-yrs,last.getUTCMonth()+1,1)).toISOString().slice(0,10);rows=rows.filter(x=>x[0]>=first);cut=Math.floor(rows.length*.7)}if(split)rows=split===1?rows.slice(0,cut):rows.slice(cut);
+ if(rows.length<30)return toast('Sample too short.');
+ let off=a.indexOf(rows[0]),span=(Date.parse(rows.at(-1)[0])-Date.parse(rows[0][0]))/315576e5,months=new Set(rows.map(x=>x[0].slice(0,7))).size;
+ let signals=rows.map((r,j)=>{let i=j+off,prev=a[i-1],ma=k=>i>=k?avg(a.slice(i-k,i).map(x=>x[1])):NaN;return [prev?.[1]<=ma(30)*(1-dip),prev?.[1]<ma(200),prev?.[1]/prev?.[2]>0?prev[2]/prev[1]:NaN]});
+ let results=['Monthly','Dip','Trend','Rotation','Low premium','Hybrid','S&P 500'].map((name,k)=>{
+ if((k===3&&rows.some(x=>!x[2]))||(k===6&&rows.some(x=>!x[3])))return [name,'Series missing'];
+ let bank=0,s=0,g=0,idx=0,mode=false,prior=0,index=1,peak=1,dd=0,costs=0,month='',bought=0,metal=0;
+ rows.forEach(([date,p,au,sp],j)=>{
+ let add=month===date.slice(0,7)?0:cash;month=date.slice(0,7);bank+=add;let [drop,trend,r]=signals[j],premium=k===4||k===5?low:pr;
+ if(k===6){idx+=bank/sp;bank=0}
+ else{
+ if(k===3){if(r<L&&!mode){bank+=s*p*(1-fee);costs+=s*p*fee;s=0;mode=true}else if(r>H&&mode){bank+=g*au*(1-gf);costs+=g*au*gf;g=0;mode=false}}
+ if(mode&&bank){let q=bank/(au*(1+gf));g+=q;costs+=q*au*gf;bank=0}
+ else if(!mode){let spend=[add?bank:0,drop?bank:0,trend?bank:0,bank,add?bank:0,drop?bank:add*.6][k],q=Math.floor(spend/(p*(1+premium)));bank-=q*p*(1+premium);s+=q;bought+=q;costs+=q*p*premium}
+ }
+ metal=s*p*(1-fee)+g*(au||0)*(1-gf);let value=bank+metal+idx*(sp||0);
+ if(prior+add>0)index*=value/(prior+add);prior=value;peak=Math.max(peak,index);dd=Math.min(dd,index/peak-1)
+ });
+ let last=rows.at(-1);return [name,usd(prior),usd(prior-months*cash),pct(100*(index**(1/span)-1)),pct(dd*100),num(s),num(g,4),num(bought),usd(costs+s*last[1]*fee+g*(last[2]||0)*gf),usd(bank)]
+ });
+ $('sim').innerHTML='<br>'+note(rows[0][0]+' – '+rows.at(-1)[0]+' · '+usd(months*cash)+' deposited · '+esc(D.histSource||'Recorded spots'))+table('Strategy|Net value|Profit|Annualized|Max drawdown|Ag oz|Au oz|Ag bought oz|Trading costs incl. exit|Cash',results)+note('Scroll across for holdings and costs. Trends wait for enough prior observations. Annualizing short periods magnifies volatility.')}
+function forecast(){let vol=metrics().vol;return card('Monte Carlo forecast',note('2,000 simulated paths for your current ounces and future deposits. Volatility defaults to the latest 30-session estimate if available, otherwise an illustrative 30%. All assumptions are editable.')+form('model()',pos('start','Silver USD / oz',D.s||'')+zero('deposit','Monthly USD',D.budget)+pos('horizon','Years · 1 to 40',5)+field('growth','Annual expected return %',3,'number','required min=-99 max=100')+zero('vol','Annual volatility %',isFinite(vol)?+vol.toFixed(2):30)+zero('infl','Inflation %',2.5)+zero('spread','Purchase premium %',6)+zero('selling','Exit discount %',3)+pos('goal','Target USD nominal',10000)+pos('ozgoal','Target oz',D.goal),'Simulate outcomes')+'<div id=paths></div>')+card('How to read this',note('Monthly lognormal price changes with constant drift and volatility. Each month buys whole ounces after the simulated move and retains change. Terminal value uses net sale proceeds plus cash. Real values use today’s dollars. Fixed random seed for reproducibility. Taxes, storage, sudden market disruptions and changing dealer premiums are excluded. These probabilities describe model paths, not predictions.'))}
+function model(){
+ let s=n('start'),m=n('deposit'),y=n('horizon'),mu=n('growth')/100,vol=n('vol')/100,inf=n('infl')/100,fee=n('spread')/100,out=n('selling')/100,target=n('goal'),goal=n('ozgoal'),oz=totals().oz,seed=72143;
+ if(!Number.isInteger(y)||y>40||y<1||out>=1||vol>1.5)return toast('Use 1–40 whole years, exit below 100% and volatility ≤150%.');
+ let rand=()=>((seed=seed*16807%2147483647)/2147483647),paths=[],hits=[],loss=0;
+ for(let i=0;i<2000;i++){let q=oz,p=s,b=0,hit=q>=goal?0:null;for(let j=1;j<=12*y;j++){
+ p*=Math.exp((Math.log1p(mu)-vol**2/2)/12+vol/Math.sqrt(12)*Math.sqrt(-2*Math.log(rand()))*Math.cos(2*Math.PI*rand()));b+=m;let units=Math.floor(b/(p*(1+fee)));q+=units;b-=units*p*(1+fee);if(hit==null&&q>=goal)hit=j}
+ if(hit!=null)hits.push(hit);let value=b+q*p*(1-out);paths.push([value,p,q]);if(value<oz*s*(1-out)+m*12*y)loss++}
+ paths.sort((a,b)=>a[0]-b[0]);hits.sort((a,b)=>a-b);
+ $('paths').innerHTML=stats(stat('End ≥ '+usd(target),pct(paths.filter(x=>x[0]>=target).length/20)),stat('Below starting net + deposits',pct(loss/20)),stat('Reach '+num(goal)+' oz',pct(hits.length/20)),stat('Median months if reached',hits.length?hits[Math.floor(hits.length/2)]:'—'))+table('Terminal portfolio|Net|Inflation adjusted|Spot on path|Ounces',[['Bear · 10th',200],['Median · 50th',1000],['Bull · 90th',1800]].map(([name,i])=>{let [z,p,q]=paths[i];return [name,usd(z),usd(z/(1+inf)**y),usd(p),num(q)]}))}
+function dataPage(){return grid(card('Preferences',form('prefs()',pos('goal','Goal in oz',D.goal)+zero('budget','Monthly USD',D.budget)+zero('other','Other investments USD',D.other)+sel('auto','Spot refresh',['Manual','Every minute'],+D.auto),'Save preferences')+note('Other investments excludes this silver. Zero disables allocation monitoring.'))+
+ card('Backup & restore',note('Windows stores Vault.json and Previous.json in %LOCALAPPDATA%\\SilverVaultPro. Press Ctrl + S to export a copy. Use Alt + 1 through 8 to switch views. Restore replaces all data. Older SilverVault purchase arrays are supported. Backups contain private financial information.')+btn('Export JSON','backup()')+' '+btn('Show JSON','showJSON()')+'<textarea id=json placeholder="Paste backup JSON or select a file"></textarea><input type=file accept=".json,.txt" onchange="loadFile(this,\'json\')"><br><br>'+btn('Review restore','restore()')+'<div id=confirm></div>'),
+ card('Historical data',note(D.hist.length?D.hist.length+' daily rows · '+esc(D.histSource)+' · '+D.hist[0][0]+' to '+D.hist.at(-1)[0]:D.spots.length+' daily spot readings on this device.')+btn('Fetch 21 years','fetchHistory()')+'<p id=loadstate></p>'+note('Yahoo Finance daily closes for SI=F and GC=F futures and ^SP500TR. Futures can diverge from physical spot, especially near contract rolls. If the provider is unavailable, import a CSV instead.')+
+ '<textarea id=csv placeholder="date,silver,gold,sp500&#10;YYYY-MM-DD,USD,USD,index"></textarea><input type=file accept=".csv,.txt" onchange="loadFile(this,\'csv\')"><br><br>'+btn('Import daily CSV','readCSV()')+' '+btn('Use saved spots','clearHistory()')+note('Use unformatted numbers. Gold and benchmark may be blank. Use a total return index to include reinvested dividends. Historical data replaces the analytical series only.')))}
+function prefs(){epoch++;busy=false;Object.assign(D,{budget:n('budget'),goal:n('goal'),other:n('other'),auto:!!n('auto')});commit();if(D.auto)refresh();toast('Preferences saved')}
+async function loadFile(el,id){if(el.files.length)$(id).value=await el.files[0].text()}
+function showJSON(){$('json').value=JSON.stringify(D);$('json').select()}
+function backup(){if(native)return send({op:'export',data:D});let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D)],{type:'application/json'}));a.download='SilverVaultPro-'+day()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),20000)}
+const dateOK=d=>typeof d==='string'&&/^\d{4}-\d\d-\d\d$/.test(d)&&isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d,positive=x=>Number.isFinite(x)&&x>0,nonneg=x=>Number.isFinite(x)&&x>=0,kind=x=>Number.isInteger(x.k)&&N[x.k]&&positive(x.q)&&Number.isInteger(x.q)&&positive(x.w),lotOK=x=>kind(x)&&(x.c===null||nonneg(x.c))&&nonneg(x.f)&&(x.d===''||dateOK(x.d)),validRows=a=>Array.isArray(a)&&a.every((r,i)=>Array.isArray(r)&&dateOK(r[0])&&positive(r[1])&&r.slice(2).every(x=>x===null||positive(x))&&(!i||r[0]>a[i-1][0]));
+function validate(x){
+ if(Array.isArray(x))x={...defaults(),lots:x.map(l=>({...l,name:l.k===2?'Jordanian Petra':''}))};
+ if(x.version!==1||!x.lots.every(lotOK)||!x.sales.every(y=>dateOK(y.date)&&lotOK(y.lot)&&nonneg(y.basis)&&Number.isFinite(y.net))||!x.quotes.every(y=>kind(y)&&dateOK(y.date)&&[y.bid,y.ask,y.s].every(p=>p===null||positive(p))&&nonneg(y.inFee)&&nonneg(y.outFee))||!validRows(x.hist)||!validRows(x.spots)||!x.ind.every(y=>dateOK(y.d)&&Number.isFinite(y.v))||!positive(x.goal)||![x.other,x.budget,x.s,x.g].every(nonneg)||!Array.isArray(x.limits)||x.limits.length!==6||!x.limits.every(nonneg)||!Array.isArray(x.seen))throw Error('Invalid data');return x}
+let pending;
+function restore(){try{pending=validate(JSON.parse(v('json')));$('confirm').innerHTML=note(pending.lots.length+' lots · '+num(sum(pending.lots,wt))+' oz. This replaces current data.')+btn('Replace my data','epoch++;busy=false;errors=Array(2);D=pending;commit(0);if(D.auto)refresh()','bad')}catch{$('confirm').textContent='Invalid backup. Nothing changed.'}}
+function clearHistory(){if(confirm('Remove imported history and use saved spot observations?')){historyAttempt=Date.now();historyMessage="Using saved spot observations.";D.hist=[];D.histSource='';commit()}}
+function readCSV(){try{let rows=v('csv').split(/\r?\n/).filter(x=>x.trim()).map(x=>x.split(',').map(s=>s.trim()));if(/^date$/i.test(rows[0][0]))rows.shift();if(rows.some(x=>x.length>4))throw Error();historyReady(rows.map(([d,s,g,b])=>[d,+s,g?+g:null,b?+b:null]).sort((a,b)=>a[0].localeCompare(b[0])),'Imported CSV')}catch{toast('Invalid CSV. Check dates and numeric fields.')}}
+function historyReady(a,source='Yahoo Finance · futures / S&P 500 total return'){
+ if($('loadstate'))$('loadstate').textContent='';
+ if(!a||a.length<2||!validRows(a))return toast('Could not load daily history. Check CSV or connection.');
+ if(source==='Imported CSV')historyMessage='Imported daily data';D.hist=a;D.histSource=source+(!a.some(r=>r[2])?' · gold missing':'')+(!a.some(r=>r[3])?' · benchmark missing':'');save();if(page===7)render();toast(a.length+' daily records loaded')}
+
+function start(d){try{let old=d;if(old)D=validate(JSON.parse(old))}catch{sessionOnly=true;toast('Storage could not be read. Backup required.')}
+ render();if(D.auto&&!sessionOnly){refresh();if(!D.hist.length||(/^Yahoo Finance/.test(D.histSource)&&D.historyFetched!==day()))fetchHistory(true)}setInterval(()=>{if(D.auto&&!sessionOnly)refresh()},60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D.auto&&!sessionOnly&&Date.now()-lastCheck>60000)refresh()});window.onresize=()=>{if(page===2)bindChart()}}
+
+const sessionID=location.hash.slice(1),root='/'+sessionID+'/';
+function disk(value){
+ const req=new XMLHttpRequest();
+ req.open(value?'POST':'GET',root+'state',false);req.send(value||null);
+ if(req.status!==200||!req.responseText||(value&&req.responseText!=='true'))throw Error('Storage error');
+ return req.responseText==='null'?null:req.responseText
+}
+function save(){
+ if(sessionOnly)return;
+ try{disk(JSON.stringify(D));$('sync').textContent='Saved on this PC · '+new Date().toLocaleTimeString()}
+ catch{sessionOnly=true;$('sync').textContent='Save failed · export JSON';toast('Save failed. Go to Data and export a backup now.');statusLine()}
+}
+function desktop(){
+ setInterval(repaintSignal,30000)
+ try{if(!/^[a-f0-9]{32}$/.test(sessionID))throw Error();start(disk())}
+ catch{$('app').innerHTML=card('Unable to open local data',note('Close this window and reopen Silver Vault Pro. If the problem persists, check Vault.json and Previous.json in %LOCALAPPDATA% with the SilverVaultPro folder.'))}
+ setInterval(()=>fetch(root+'ping').catch(()=>{$('sync').textContent='Disconnected · export JSON'}),30000)
+ window.addEventListener('pagehide',()=>navigator.sendBeacon(root+'close',''))
+ window.addEventListener('keydown',e=>{
+ if(e.ctrlKey&&!e.altKey&&!e.shiftKey&&e.key.toLowerCase()==='s'){e.preventDefault();backup()}
+ if(e.altKey&&/^[0-9]$/.test(e.key)){e.preventDefault();go(e.key==="0"?9:+e.key-1)}
+ })
+}
+async function feed(i){
+ let r=await fetch(root+'feed'+i,{signal:AbortSignal.timeout(32000),cache:'no-store'});
+ if(!r.ok)throw Error();return r.text()
+}
+let loadingHistory=false,historyAttempt=0,historyMessage='',macroAttempt=0
+function showHistoryMessage(s){
+ historyMessage=s
+ for(let id of ['loadstate','historyStatus','signalLoad'])if($(id))$(id).textContent=s
+}
+function onMarket(){
+ if(page!==2)return
+ if(D.auto&&!busy&&!sessionOnly&&Date.now()-lastCheck>59000)refresh()
+ if(D.auto&&!sessionOnly&&Date.now()-historyAttempt>300000&&(!D.hist.length||(/^Yahoo Finance/.test(D.histSource)&&D.historyFetched!==day())))fetchHistory(true)
+ if(D.auto&&!sessionOnly&&!D.ind.length&&!macroAttempt){macroAttempt=Date.now();macro(true)}
+}
+async function readChart(i){
+ let failures=[]
+ for(let j of [i,i+7]){
+ try{
+ let r=JSON.parse(await feed(j))
+ if(r?.errorCode)throw Error((r.http?'HTTP ':'Windows ')+r.errorCode)
+ let a=r?.chart?.result?.[0],m=new Map()
+ if(!a?.timestamp)throw Error('No data')
+ a.timestamp.forEach((t,k)=>{let p=a.indicators.quote[0].close[k];if(positive(p))m.set(new Date(t*1000).toISOString().slice(0,10),+p.toFixed(5))})
+ if(m.size>1)return m
+ throw Error('Insufficient data')
+ }catch(e){failures.push(e.message.slice(0,55))}
+ }
+ throw Error(failures.join(' / '))
+}
+async function fetchHistory(auto=false){
+ if(loadingHistory)return
+ if(D.hist.length&&!/^Yahoo Finance/.test(D.histSource)&&(auto||!confirm('Replace the imported series with downloaded history?')))return
+ let owner=D,old=D.hist
+ loadingHistory=true;historyAttempt=Date.now();showHistoryMessage('Downloading daily prices for silver, gold and the benchmark…')
+ try{
+ let [silver,gold,index]=await Promise.allSettled([2,3,4].map(readChart))
+ if(owner!==D||old!==D.hist)return
+ if(silver.status==='rejected')throw silver.reason
+ let cut=new Date();cut.setFullYear(cut.getFullYear()-21)
+ let keys=[...silver.value.keys()].sort().filter(d=>d>=day(cut))
+ let valid=[gold.value,index.value].filter(Boolean)
+ let shared=keys.filter(d=>valid.every(m=>m.has(d)))
+ if(shared.length>keys.length*.92)keys=shared
+ let rows=keys.map(d=>[d,silver.value.get(d),gold.value?.get(d)||null,index.value?.get(d)||null])
+ if(rows.length<2||!validRows(rows))throw Error('No usable daily closes')
+ if(old.length&&/^Yahoo Finance/.test(D.histSource)&&rows.length<old.length*.8)throw Error('Incomplete response. Kept previously downloaded prices')
+ D.historyFetched=day()
+ historyMessage=rows.length+' daily prices loaded through '+rows.at(-1)[0]+'.'
+ historyReady(rows);showHistoryMessage(historyMessage)
+ if(page===2)updateCharts()
+ }catch(e){showHistoryMessage('Daily history unavailable · '+e.message+'. Spot tracking works independently. Retry here or import a CSV under Data.')}
+ finally{loadingHistory=false;repaintSignal()}
+}
+function samples(){
+ return Array.isArray(D.recent)?D.recent.filter(r=>Array.isArray(r)&&Number.isFinite(r[0])&&r[0]>Date.now()-86400000&&positive(r[1])):[]
+}
+function recordSample(){
+ if(!D.s||errors[0]||D.source==='Manual')return
+ let a=samples(),t=Date.now(),stamp=Date.parse(D.time)
+ if(!isFinite(stamp)||t-stamp>900000)return
+ let g=!errors[1]&&D.g&&Math.abs(stamp-Date.parse(D.goldTime))<900000?D.g:null
+ if(a.length&&t-a.at(-1)[0]<30000)a.pop()
+ a.push([t,D.s,g]);D.recent=a.slice(-1440)
+}
+function liveChart(){
+ let c=$('liveChart');if(!c)return
+ let a=samples(),legend=$('liveCaption')
+ if(!a.length){
+ c.hidden=true;legend.textContent=D.s?'Last silver quote '+usd(D.s)+' · '+when(D.time)+' · Waiting for a fresh automatic quote.':busy?'Requesting the first silver quote…':'No silver quote yet. Check the connection message above or use manual entry below.'
+ return
+ }
+ c.hidden=false;let w=Math.max(260,c.clientWidth),z=c.getContext('2d');c.width=w*2;c.height=302;z.scale(2,2)
+ let p=a.map(r=>r[1]),min=Math.min(...p),max=Math.max(...p),mid=(min+max)/2,pad=Math.max(.005,(max-min)*.6),x=i=>a.length===1?w/2:12+(w-110)*(a[i][0]-a[0][0])/Math.max(1,a.at(-1)[0]-a[0][0]),y=v=>65-(v-mid)*50/pad
+ for(let i of [-1,0,1]){let v=mid+pad*i;z.fillStyle='#26394a';z.fillRect(8,y(v),w-97,1);z.fillStyle='#abc1d2';z.font='12px system-ui';z.fillText(usd(v),w-80,y(v)+4)}
+ z.beginPath();p.forEach((v,i)=>z.lineTo(x(i),y(v)));z.strokeStyle='#70e5c5';z.lineWidth=2;z.stroke()
+ z.beginPath();z.arc(x(a.length-1),y(p.at(-1)),5,0,Math.PI*2);z.fillStyle='#70e5c5';z.fill()
+ let time=r=>new Date(r[0]).toLocaleTimeString()
+ z.fillText(time(a[0]),8,144);if(a.length>1)z.fillText(time(a.at(-1)),w-100,144)
+ legend.textContent=a.length===1?'First reading · '+usd(p[0])+' per oz. The next successful check adds another point.':a.length+' readings · Low '+usd(min)+' · High '+usd(max)+' · '+pct(100*(p.at(-1)/p[0]-1))+' since first reading'
+}
+function updateCharts(){
+ if(page!==2)return
+ if($('dailyPanel'))$('dailyPanel').innerHTML=dailyPanel()
+ bindChart()
+}
+function bindChart(){
+ if(!$('series'))return
+ $('series').onchange=()=>{series=n('series');draw()}
+ try{liveChart();draw()}catch(e){showHistoryMessage('Chart display error · '+e.message)}
+}
+async function macro(auto=false){
+ if(!auto)toast('Checking FRED…');let original=D;
+ let rows=[];
+ await Promise.all([5,6,7].map(async j=>{
+ try{let a=(await feed(j)).trim().split(/\r?\n/).slice(1).map(x=>x.split(',')).filter(x=>x[1]&&isFinite(+x[1]));
+ for(let k=a.length-2;k<a.length;k++)rows.push({i:j-4,d:a[k][0],v:j===7?(a[k][1]/a[k-12][1]-1)*100:+a[k][1],u:'%'})}catch{}
+ }));
+ if(original===D&&(!auto||(!D.ind.length&&rows.length)))macroReady(rows)
+}
+// Orthographic projection of a solid, with separate engraved faces and a faceted edge.
+const walletState={lot:0,piece:0,individual:false,yaw:-.35,pitch:.12,spin:!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,frame:0,drag:null,stamp:0}
+const faceCache=new Map(),tau=2*Math.PI
+function coinArt(x,reverse,size=720){
+ const petra=x.k===2&&/petra|jordan/i.test(x.name||''),barShape=x.k===3
+ const key=[size,x.k,petra,x.y,x.w,reverse].join('|')
+ if(faceCache.has(key))return faceCache.get(key)
+ let c=document.createElement('canvas');c.width=c.height=size
+ let g=c.getContext('2d');g.scale(size/720,size/720);g.translate(360,360)
+ function metal(x1,y1,x2,y2,colors){let m=g.createLinearGradient(x1,y1,x2,y2);colors.forEach((s,i)=>m.addColorStop(i/(colors.length-1),s));return m}
+ let shadow='#485969',shine='#faffff',steel=metal(-290,-260,280,280,['#7d91a4','#f0f8fc','#afc1cf','#e8f0f6','#8595a6','#e0ebf6']),raised=metal(-190,-170,180,170,['#fafcff','#8697a8','#fff','#91a6b8','#f6fcff'])
+ function circle(r){let p=new Path2D();p.arc(0,0,r,0,tau);return p}
+ function stroke(p,color,w){g.strokeStyle=color;g.lineWidth=w;g.stroke(p)}
+ function fill(p,color){g.fillStyle=color;g.fill(p)}
+ function relief(p,w=3){g.save();g.translate(1,4);stroke(p,shadow,w+2);g.translate(-2,-6);stroke(p,shine,w+1);g.translate(1,2);fill(p,raised);stroke(p,shadow,w*.55);g.restore()}
+ function line(x,y,u,v,w=2){let p=new Path2D();p.moveTo(x,y);p.lineTo(u,v);stroke(p,shadow,w);g.save();g.translate(0,-2);stroke(p,shine,w*.65);g.restore()}
+ function label(t,y,font,max=490){g.font=font;g.textAlign='center';g.textBaseline='middle';g.fillStyle=shine;g.fillText(t,-1,y-2,max);g.fillStyle=shadow;g.fillText(t,1,y+2,max);g.fillStyle='#334759';g.fillText(t,0,y,max)}
+ function arcText(t,bottom=false){let count=t.length,step=Math.min(.127,2.54/count);[...t].forEach((s,i)=>{g.save();g.rotate((bottom?-1:1)*(i-(count-1)/2)*step);label(s,bottom?289:-289,'bold 33px Georgia');g.restore()})}
+ g.fillStyle=steel;g.fillRect(-360,-360,720,720)
+ if(barShape){
+ for(let r of [342,323,305]){g.strokeStyle=r===323?shadow:shine;g.lineWidth=4;g.strokeRect(-r,-r,2*r,2*r)}
+ label(reverse?'SILVER VAULT':'FINE SILVER',-207,'bold 48px Georgia')
+ label(reverse?'SV':'Ag',-10,'bold 193px Georgia')
+ label(num(x.w,4)+' TROY OZ',200,'bold 46px Georgia')
+ }else{
+ for(let i=0;i<360;i++){g.save();g.rotate(i*tau/360);g.fillStyle=i%2?'#ffffff29':'#23374c17';g.fillRect(-.67,50,1.33,201);g.restore()}
+ for(let r of [354,347,326,260,253]){stroke(circle(r),shadow,r===347?7:3);stroke(circle(r-3),shine,2)}
+ for(let i=0;i<132;i++){g.save();g.rotate(i*tau/132);g.translate(0,336);fill(circle(4),shadow);g.translate(-1,-1);fill(circle(3.4),shine);g.restore()}
+ arcText(reverse?'S I L V E R   V A U L T':petra?'P E T R A   •   J O R D A N':['AMERICAN SILVER EAGLE','CANADIAN MAPLE LEAF','FINE SILVER','SILVER BAR','SILVER BULLION'][x.k])
+ arcText(reverse?'F I N E   S I L V E R':num(x.w,4)+' TROY OZ   •   SILVER',true)
+ for(let s of [-1,1]){g.save();g.translate(290*s,0);relief(new Path2D('M0 -15 L5 -5 L15 0 L5 5 L0 15 L-5 5 L-15 0 L-5 -5 Z'));g.restore()}
+ if(reverse){
+ for(let i=0;i<40;i++){g.save();g.rotate(i*tau/40);line(0,183,0,i%2?212:234,3);g.restore()}
+ stroke(circle(174),shadow,2);stroke(circle(171),shine,2)
+ label('Ag',-32,'bold 152px Georgia');label(num(x.w,4)+' OZ',83,'bold 30px Georgia',230)
+ }else if(x.k===0){
+ // Original heraldic eagle, layered flight feathers and a striped shield.
+ for(let side of [-1,1]){
+ g.save();g.scale(side,1)
+ for(let i=7;i>=0;i--){let u=197-i*i*1.7,v=-145+i*37
+ relief(new Path2D('M 15 -42 Q 122 -28 '+u+' '+v+' Q '+(u-12)+' '+(v+55)+' 23 '+(i*11-11)+' Z'))
+ line(35,i*8-25,u-17,v+20,2)}
+ for(let i=0;i<4;i++){g.save();g.rotate(-.15*i);relief(new Path2D('M 0 28 Q 24 88 19 170 L 0 190 L -12 162 Z'));g.restore()}
+ g.restore()}
+ relief(new Path2D('M -54 -30 Q -44 -84 -29 -111 Q -10 -149 37 -134 L 64 -125 Q 85 -122 87 -95 L 50 -101 L 25 -76 L 54 -28 Z'))
+ fill(new Path2D('M 8 -121 L 35 -118 L 20 -111 Z'),shadow)
+ relief(new Path2D('M -78 -32 Q -30 -28 0 -45 Q 30 -28 78 -32 Q 77 70 0 108 Q -77 70 -78 -32 Z'))
+ line(-70,0,70,0,5)
+ for(let i=-3;i<=3;i++)line(i*16,5,i*16,87-Math.abs(i)*16,6)
+ label('★  ★  ★',-17,'bold 17px Georgia')
+ }else if(x.k===1){
+ let a=[[0,-212],[37,-142],[78,-164],[58,-51],[115,-107],[126,-76],[196,-91],[174,-21],[203,-11],[104,69],[118,104],[13,90],[6,188]]
+ let p=new Path2D();[...a,...a.slice(1).reverse().map(([u,v])=>[-u,v])].forEach(([u,v])=>p.lineTo(u,v));p.closePath();relief(p,5)
+ line(0,-170,0,172,6)
+ for(let s of [-1,1]){line(0,52,s*162,-59,4);line(0,-2,s*50,-122,3);line(s*65,8,s*98,-62);line(s*45,22,s*128,25)}
+ }else if(petra){
+ const slab=(u,v,w,h)=>{let p=new Path2D();p.rect(u,v,w,h);relief(p,2)}
+ for(let i=0;i<3;i++)slab(-164+i*6,152-i*10,328-i*12,7)
+ slab(-146,-5,292,12);slab(-153,12,306,9)
+ for(let u of [-135,-86,-42,42,86,135]){slab(u-9,33,18,90);slab(u-13,24,26,10);slab(u-13,122,26,9);line(u,37,u,118)}
+ for(let u of [-115,-80,-28,28,80,115]){slab(u-8,-93,16,84);slab(u-11,-100,22,10);line(u,-88,u,-13)}
+ relief(new Path2D('M-143 -104 L-54 -144 L-54 -104 Z M143 -104 L54 -144 L54 -104 Z M-47 -104 Q0 -186 47 -104 Z'))
+ slab(-16,-159,32,12);slab(-7,-187,14,26);slab(-24,60,48,70);slab(-30,52,60,8)
+ }else{label('Ag',-22,'bold 187px Georgia');label('S I L V E R',111,'bold 30px Georgia')}
+ if(!reverse&&x.y)label(String(x.y),215,'bold 28px Georgia',160)
+ }
+ if(faceCache.size>=18)faceCache.delete(faceCache.keys().next().value)
+ faceCache.set(key,c);return c
+}
+function renderMetal(canvas,x,yaw,pitch,mini=false){
+ let w=mini?46:canvas.clientWidth,h=mini?46:canvas.clientHeight
+ if(!w||!h)return
+ let scale=mini?2:Math.min(2,window.devicePixelRatio||1)
+ if(canvas.width!==Math.round(w*scale)||canvas.height!==Math.round(h*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale)}
+ let ctx=canvas.getContext('2d');ctx.setTransform(scale,0,0,scale,0,0);ctx.clearRect(0,0,w,h)
+ let bar=x.k===3,r=mini?20:Math.min(h*.414,Math.max(54,(w-104)*.455)),rx=bar?r*.55:r,ry=bar?r*.91:r,d=r*(bar?.11:.078)
+ const c=Math.cos(yaw),s=Math.sin(yaw),u=Math.cos(pitch),v=Math.sin(pitch),side=c*u>=0?1:-1
+ // Project the rotated local x, y and z axes into the view plane.
+ let ax=c*rx,ay=v*s*rx,by=u*ry,bx=s*d,dy=-v*c*d
+ ctx.save();ctx.translate(w/2,h*.48)
+ if(!mini){
+ ctx.save();ctx.translate(0,h*.46);ctx.scale((Math.abs(c)*.55+.55)*r,r*.086)
+ let grad=ctx.createRadialGradient(0,0,0,0,0,1);grad.addColorStop(0,'#010812d9');grad.addColorStop(1,'#01081200');ctx.fillStyle=grad;ctx.fillRect(-1,-1,2,2);ctx.restore()
+ }
+ let steps=bar?4:mini?64:320
+ for(let j=0;j<steps;j++){
+ let a=j*tau/steps+(bar?Math.PI/4:0),b=a+tau/steps,m=(a+b)*.5,rad=bar?Math.SQRT2:1
+ let nx=c*Math.cos(m),ny=v*s*Math.cos(m)+u*Math.sin(m),nz=-u*s*Math.cos(m)+v*Math.sin(m)
+ if(nz<0)continue
+ let light=Math.max(0,-nx*.38-ny*.64+nz*.62),z=Math.round(Math.min(229,49+light*129+(bar?0:j%2?38:-19)+55*Math.pow(light,15)))
+ ctx.fillStyle=ctx.strokeStyle='rgb('+z+','+(z+10)+','+(z+22)+')';ctx.lineWidth=.7
+ let p=rad*Math.cos(a),q=rad*Math.sin(a),t=rad*Math.cos(b),k=rad*Math.sin(b)
+ ctx.beginPath();ctx.moveTo(p*ax+bx,p*ay+q*by+dy);ctx.lineTo(t*ax+bx,t*ay+k*by+dy);ctx.lineTo(t*ax-bx,t*ay+k*by-dy);ctx.lineTo(p*ax-bx,p*ay+q*by-dy);ctx.closePath();ctx.fill();ctx.stroke()
+ }
+ if(Math.abs(c*u)>.0005){
+ ctx.transform(side*ax,side*ay,0,by,side*bx,side*dy)
+ ctx.beginPath();if(bar)ctx.rect(-1,-1,2,2);else ctx.arc(0,0,1,0,tau);ctx.clip()
+ ctx.drawImage(coinArt(x,side<0,mini?144:720),-1,-1,2,2)
+ let glint=ctx.createLinearGradient(-1.35,-.6,1.35,.6),center=.5+.32*Math.sin(yaw*2+.35)
+ glint.addColorStop(0,'#001a3955');glint.addColorStop(center-.15,'#182d460e');glint.addColorStop(center,'#ffffff85');glint.addColorStop(center+.14,'#ffffff00');glint.addColorStop(1,'#00162b55')
+ ctx.fillStyle=glint;ctx.fillRect(-1,-1,2,2)
+ ctx.fillStyle='rgba(8,25,47,'+(.54*(1-Math.abs(c*u)))+')';ctx.fillRect(-1,-1,2,2)
+ }
+ ctx.restore()
+}
+function wallet(){
+ let a=walletState
+ if(!D.lots.length)return card('Your wallet is empty',note('Add a purchase to see it here.')+btn('Add a purchase','go(1)','primary'))
+ a.lot=Math.min(Math.max(0,a.lot),D.lots.length-1)
+ let x=D.lots[a.lot],qty=sum(D.lots,t=>t.q)
+ a.piece=a.individual?Math.max(0,Math.min(x.q-1,a.piece)):0
+ let index=a.individual?sum(D.lots.slice(0,a.lot),t=>t.q)+a.piece:a.lot
+ let list=D.lots.map((t,i)=>'<button class="witem '+(i===a.lot?'pick':'')+'" aria-pressed="'+(i===a.lot)+'" onclick="walletJump('+i+')"><canvas aria-hidden="true" id="mini'+i+'"></canvas><span>'+esc(t.name||N[t.k])+' '+esc(t.y)+'<small>'+num(t.q)+' × '+num(t.w,4)+' oz · '+num(wt(t),4)+' oz</small></span></button>').join('')
+ return '<div class=wlayout><section class=wrail><div class=cap>Inventory</div><div class=big>'+num(totals().oz,4)+' oz</div><small>'+num(qty)+' pieces · '+D.lots.length+' lots</small><div class=wlist>'+list+'</div>'+btn('+ Add purchase','go(1)')+'</section><section class=wstage><div class=row><div class=cap aria-live=polite>'+(a.individual?'Piece ':'Lot ')+num(index+1)+' / '+num(a.individual?qty:D.lots.length)+'</div><div class=wmode>'+btn('Lots','walletMode(false)',!a.individual?'primary':'')+btn('Pieces','walletMode(true)',a.individual?'primary':'')+'</div></div><h2>'+esc(x.name||N[x.k])+' '+esc(x.y)+'</h2><small>'+esc(x.name?N[x.k]+' · ':'')+(a.individual?'Piece '+num(a.piece+1)+' of '+num(x.q)+' in this lot':num(x.q)+' pieces')+' · '+num(x.w,4)+' fine oz each</small><div class=wscene><button aria-label="Previous item" onclick="walletNext(-1)">‹</button><canvas id=wmodel tabindex=0 aria-label="Rotating silver model. Drag to turn. Use left and right arrows to browse."></canvas><button aria-label="Next item" onclick="walletNext(1)">›</button></div><div class=wtools><button id=wspin onclick="walletSpin()">'+(a.spin?'Ⅱ Pause':'↻ Spin 360°')+'</button>'+btn('Front','walletFace(0)')+btn('Back','walletFace(Math.PI)')+btn('Edit lot','walletEdit()')+'</div><small class=wfoot>Scroll on the model or use ← → to browse · Drag to turn</small><div id=wvalues></div><small>Illustrative design · One model represents each lot. Pieces share their lot’s details.</small></section></div>'
+}
+function walletValues(){
+ let a=walletState,x=D.lots[a.lot]
+ if(!$('wvalues')||!x)return
+ let ounces=a.individual?x.w:wt(x),basis=cost(x)/(a.individual?x.q:1)
+ $('wvalues').innerHTML=stats(stat(a.individual?'Piece weight':'Lot weight',num(ounces,4)+' oz'),stat('Cost',isFinite(basis)?usd(basis):'Add cost'),stat('Melt value',D.s?usd(ounces*D.s):'Awaiting spot'))+note(D.s?usd(D.s)+' / oz · '+esc(D.source)+' · '+when(D.time)+(errors[0]?' · Saved quote':''):'Check Market for price availability.')
+}
+function walletEdit(){page=1;edit=walletState.lot;render();scrollTo(0,0)}
+function walletMode(p){walletState.individual=p;walletState.piece=0;render()}
+function walletJump(i,p=0){
+ const a=walletState;a.lot=(i+D.lots.length)%D.lots.length;a.piece=p;a.yaw=-.32;a.pitch=.12
+ render()
+}
+function walletNext(dir){
+ const a=walletState
+ if(!D.lots.length)return
+ if(a.individual){
+ let p=a.piece+dir
+ if(p>=0&&p<D.lots[a.lot].q)return walletJump(a.lot,p)
+ if(p<0)return walletJump(a.lot-1,D.lots[(a.lot+D.lots.length-1)%D.lots.length].q-1)
+ }
+ walletJump(a.lot+dir)
+}
+function walletSpin(on=!walletState.spin){
+ let a=walletState;a.spin=on;a.stamp=0
+ $('wspin').textContent=on?'Ⅱ Pause':'↻ Spin 360°'
+ walletPaint()
+}
+function walletFace(yaw){walletState.yaw=yaw;walletState.pitch=0;walletSpin(false)}
+function walletPaint(t){
+ let a=walletState,m=$('wmodel')
+ cancelAnimationFrame(a.frame)
+ if(page!==8||!m)return
+ if(t&&a.spin){if(a.stamp)a.yaw=(a.yaw+Math.min(60,t-a.stamp)*tau/12500)%tau;a.stamp=t}
+ renderMetal(m,D.lots[a.lot],a.yaw,a.pitch)
+ if(a.spin)a.frame=requestAnimationFrame(walletPaint)
+}
+let scrollClock=-1000
+function mountWallet(){
+ let m=$('wmodel'),a=walletState
+ if(!m)return
+ walletValues()
+ D.lots.forEach((x,i)=>renderMetal($('mini'+i),x,-.19,.08,true))
+ let pick=document.querySelector('.witem.pick'),rail=pick.parentNode
+ rail.scrollTop=pick.offsetTop-rail.offsetTop-(rail.clientHeight-pick.offsetHeight)/2
+ rail.scrollLeft=pick.offsetLeft-rail.offsetLeft-(rail.clientWidth-pick.offsetWidth)/2
+ m.onpointerdown=e=>{if(!e.isPrimary)return;m.setPointerCapture(e.pointerId);a.drag=[e.clientX,e.clientY,a.yaw,a.pitch];walletSpin(false)}
+ m.onpointermove=e=>{if(!a.drag||!e.isPrimary)return;let [x,y,r,p]=a.drag;a.yaw=r+(e.clientX-x)*.016;a.pitch=Math.max(-1.25,Math.min(1.25,p-(e.clientY-y)*.012));walletPaint()}
+ m.onpointerup=m.onpointercancel=m.onlostpointercapture=()=>{a.drag=null}
+ m.addEventListener('wheel',e=>{
+ if(e.ctrlKey||a.drag)return
+ let d=Math.abs(e.deltaY)>Math.abs(e.deltaX)?e.deltaY:e.deltaX
+ if(!d)return
+ e.preventDefault();let now=performance.now()
+ if(now-scrollClock<260)return
+ scrollClock=now;walletNext(Math.sign(d))
+ },{passive:false})
+ walletPaint()
+}
+window.addEventListener('keydown',e=>{
+ if(page!==8||!$('wmodel')||e.altKey||e.ctrlKey||e.metaKey)return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();walletNext(e.key==='ArrowRight'?1:-1)}
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();walletSpin()}
+})
+window.addEventListener('resize',()=>{if(page===8)walletPaint()})
+
+let selectedDeal=null,modelCache=null
+function quant(a,f){let n=(a.length-1)*f,i=Math.floor(n);return a[i]+(a[Math.ceil(n)]-a[i])*(n-i)}
+function analogues(rows){
+ const today=day()
+ if(modelCache&&modelCache.rows===rows&&modelCache.date===today&&modelCache.len===rows.length)return modelCache.result
+ const a=rows.filter(r=>r[0]<today).slice(-5300),p=a.map(r=>r[1]),end=p.length-1
+ const result=compute()
+ modelCache={rows,date:today,len:rows.length,result}
+ return result
+ function compute(){
+ if(end<49)return {reason:'At least 50 completed daily closes are needed to measure the current trend. Load several years for historical comparisons.'}
+ let dates=a.map(r=>Date.parse(r[0])/86400000)
+ if(Date.parse(today)/86400000-dates[end]>5)return {reason:'The most recent completed close is '+a[end][0]+'. Refresh daily history before using this signal.'}
+ const gaps=[0],values=[0],logs=[0],sq=[0]
+ for(let i=0;i<=end;i++){
+ let change=i?Math.log(p[i]/p[i-1]):0
+ gaps.push(gaps[i]+(i&&dates[i]-dates[i-1]>7?1:0))
+ values.push(values[i]+p[i]);logs.push(logs[i]+change);sq.push(sq[i]+change*change)
+ }
+ function features(i){
+ let ma=(values[i+1]-values[i-49])/50,mean=(logs[i+1]-logs[i-19])/20
+ return [100*(p[i]/ma-1),100*(p[i]/p[i-20]-1),100*Math.sqrt(Math.max(0,(sq[i+1]-sq[i-19])/20-mean*mean)*252)]
+ }
+ let valid=(i,j)=>gaps[j+1]===gaps[i+1]&&dates[j]-dates[i]<=(j-i)*1.75
+ if(!valid(end-49,end))return {reason:'Recent history has gaps. Use daily trading closes for the predictor.'}
+ const [dev,mom,vol]=features(end),pool=[],base=[]
+ for(let i=49;i+21<=end;i++){
+ if(!valid(i-49,i+21))continue
+ let [d,m,v]=features(i),distance=Math.hypot((d-dev)/5,(m-mom)/6,(v-vol)/15)
+ let change=100*(p[i+21]/p[i]-1)
+ if((end-i)%21===0)base.push(change)
+ if(distance<=2)pool.push({i,distance,change,from:a[i][0],to:a[i+21][0]})
+ }
+ let matches=[]
+ for(let r of pool.sort((x,y)=>x.distance-y.distance)){
+ if(matches.every(t=>Math.abs(t.i-r.i)>=21))matches.push(r)
+ if(matches.length===40)break
+ }
+ let report={asof:a[end][0],dev,mom,vol,matches}
+ if(matches.length<12)return {...report,reason:'Only '+matches.length+' comparable periods found. At least 12 are required. Try a longer daily series or wait for less unusual market conditions.'}
+ let returns=matches.map(t=>t.change).sort((x,y)=>x-y)
+ return {...report,returns,base,lo:quant(returns,.25),med:quant(returns,.5),hi:quant(returns,.75)}
+ }
+}
+function currentDeals(){return D.quotes.filter(x=>x.date===day()&&positive(unit(x))&&positive(net(x)))}
+function chosenDeal(){let choices=currentDeals();return choices.includes(selectedDeal)?selectedDeal:choices[0]}
+function evaluateBuy(){
+ let model=analogues(historyRows()),deal=chosenDeal(),age=Date.now()-Date.parse(D.time)
+ let block=!D.s?'Waiting for a silver spot price.':D.source==='Manual'?'Resume automatic prices to verify the spot quote.':errors[0]?'The silver refresh failed. Saved prices cannot trigger a buy signal.':!isFinite(age)||age>900000||age< -300000?'The silver quote is older than 15 minutes or has an invalid timestamp. Refresh prices.':model.reason
+ let out={model,deal,title:'No signal',tone:'warn',reason:block}
+ if(block)return out
+ let {returns,base,med}=model, hurdle=deal?100*(unit(deal)-net(deal))/D.s:0
+ let wins=returns.filter(x=>x>hurdle).length, rate=wins/returns.length,normal=base.filter(x=>x>hurdle).length/base.length
+ let mood=rate>=.60&&med>hurdle&&rate>=normal+.05?'Favorable':rate<.45||med<=hurdle?'Weak':'Mixed'
+ let reason=wins+' of '+returns.length+' similar periods '+(deal?'covered this spread':'ended higher')+'. '
+ Object.assign(out,{wins,rate,normal,hurdle,mood,reason})
+ if(!deal)return {...out,title:mood+' market · check costs',tone:'muted',reason:reason+'Enter today’s all-in ask and net buyback to assess a physical purchase.'}
+ let order=unit(deal)*wt(deal),allocation=100*(totals().oz+wt(deal))*D.s/((totals().oz+wt(deal))*D.s+D.other)
+ let ceiling=Math.min(net(deal)+D.s*quant(returns,.4)/100,D.limits[4]>0?D.limits[4]:Infinity,D.budget/wt(deal))
+ Object.assign(out,{order,allocation,ceiling})
+ let stop=net(deal)>unit(deal)?'The bid exceeds the ask. Verify both prices.':order>D.budget+.000001?'The order exceeds your monthly budget.':D.other>0&&allocation>D.limits[3]?'This purchase would exceed your silver allocation limit.':D.limits[4]>0&&unit(deal)>D.limits[4]?'The delivered price exceeds your cost limit.':Math.abs(D.s/deal.s-1)>.02&&deal.s?'Spot moved over 2% from the quoted price. Get a new quote.':null
+ if(stop)return {...out,title:'Wait',reason:stop+' '+reason}
+ if(mood==='Favorable'&&unit(deal)<=ceiling)return {...out,title:'Consider a purchase',tone:'good',reason:reason+'The median move exceeded costs and the hit rate beat the broader sample.'}
+ return {...out,title:mood==='Weak'?'Wait':'Watch',reason:reason+(med<=hurdle?'The median move did not cover the spread.':'The comparison does not clear all three signal thresholds.')}
+}
+function signalHeader(r,short=false){
+ return '<section class="buybox"><div class=row><div><div class=cap>Buy signal · 21 trading sessions</div><h2 class="'+r.tone+'" style="font-size:24px;margin:6px 0">'+r.title+'</h2></div>'+(short?btn('View signal','go(9)'):btn('Refresh prices','resume()'))+'</div>'+note(esc(r.reason))+(r.deal?'<small>'+esc(r.deal.shop)+' · '+N[r.deal.k]+' · '+num(r.deal.q)+' × '+num(r.deal.w)+' oz · '+usd(unit(r.deal))+' / oz</small>':'')+'</section>'
+}
+function signalReport(){
+ const r=evaluateBuy(),m=r.model,x=r.deal
+ let a=signalHeader(r)
+ if(m.asof)a+=card('Latest completed session · '+m.asof,stats(stat('Above / below 50-day mean',pct(m.dev)),stat('20-session return',pct(m.mom)),stat('Annualized volatility',pct(m.vol)))+note(esc(D.hist.length?D.histSource:'Saved daily spot prices')+'. Today’s unfinished session is excluded.'))
+ if(!m.returns)return a
+ if(r.rate!=null){
+ a+=card(x?'Would the spread have been covered?':'How often did silver rise?',stats(stat('Similar periods',pct(r.rate*100),r.wins+' of '+m.returns.length),stat('All sampled periods',pct(100*r.normal),m.base.length+' periods'),stat('Median price move',pct(m.med)),stat('Middle half of moves',pct(m.lo)+' to '+pct(m.hi)))+bar(100*r.rate,100)+note('These are historical frequencies. They do not establish the probability of a future gain.'))
+ if(x)a+=card('Your offer · '+esc(x.shop),stats(stat('All-in order',usd(r.order)),stat('Break-even spot',usd(D.s+unit(x)-net(x)),pct(r.hurdle)+' rise required'),stat('Median scenario',usd((D.s*m.med/100+net(x)-unit(x))*wt(x)),'Order gain after spread'),stat('Lower quartile scenario',usd((D.s*m.lo/100+net(x)-unit(x))*wt(x)),'Losses can be larger'))+note('Assumes the buyback price follows spot dollar for dollar. The spread can change. Taxes and storage are excluded.')+note('Monthly budget '+usd(D.budget)+' · '+(D.other>0?'Silver after order at melt value '+pct(r.allocation)+' · Limit '+pct(D.limits[3]):'Allocation check off. Enter other investments in Data to enable it.')+'. The budget check compares this order alone.'))
+ }
+ return a+'<details><summary>Inspect '+m.matches.length+' matched periods</summary>'+table('Start|End|Silver change',m.matches.map(t=>[t.from,t.to,pct(t.change)]))+'</details>'
+}
+function signalPage(){
+ let choices=currentDeals()
+ return '<div id=signalReport>'+signalReport()+'</div>'+card('Dealer offer',note('Choose today’s quote from Deals or enter a new one below. Include fees in each per-ounce price. The most recent complete quote is selected by default.')+(choices.length?sel('sigChoice','Today’s offers',choices.map(t=>t.shop+' · '+N[t.k]+' · '+num(t.q)+' × '+num(t.w)+' oz · '+usd(unit(t))+' / oz'),choices.indexOf(chosenDeal())):'')+
+ form('addSignalDeal()',sel('sk','Product',N)+field('ss','Dealer','Local shop','text','required')+pos('sw','Fine oz per piece',1)+pos('sn','Number of pieces',1)+pos('sa','All-in ask USD / oz','')+pos('sb','Net buyback USD / oz',''),'Save offer & evaluate')+note('This adds a dated quote to Deals. It also updates today’s valuation for that product. Recheck the quote before buying.'))+
+ card('History & assumptions','<p id=signalLoad>'+esc(historyMessage)+'</p>'+btn('Refresh history','fetchHistory()')+' '+btn('Import daily CSV','go(7)')+
+ '<details><summary>How the signal works</summary>'+note('The model compares the latest completed daily close with up to 5,300 prior observations. It matches distance from the 50-day mean, 20-session momentum and annualized volatility. Differences are scaled by 5, 6 and 15 percentage points. The closest 12–40 cases within a combined distance of 2 are used. Their next 21-session returns do not overlap. The baseline samples every 21 sessions from the end of the same series.')+note('A favorable signal requires at least 60% of matches to beat the spread, at least 5 percentage points above the baseline, and a median move above costs. A purchase also needs the 40th percentile to cover the spread, plus the budget and any configured limits. These are illustrative rules without proven predictive accuracy. Futures and spot can diverge. This app never trades.')+'</details>')
+}
+function addSignalDeal(){
+ let w=n('sw'),q=n('sn'),k=n('sk'),shop=v('ss')
+ if(!shop||!Number.isInteger(q)||(k<2&&w!==1)||n('sb')>n('sa'))return toast('Verify dealer, whole pieces, 1 oz for sovereign coins and bid ≤ ask.')
+ selectedDeal={shop,k,w,q,ask:n('sa')*w,bid:n('sb')*w,inFee:0,outFee:0,date:day(),s:D.s&&!errors[0]&&Date.now()-Date.parse(D.time)<900000?D.s:null}
+ D.quotes.unshift(selectedDeal);commit(9)
+}
+function repaintSignal(){
+ if(page===9&&$('signalReport'))$('signalReport').innerHTML=signalReport()
+ if(page===0&&$('signalSummary'))$('signalSummary').innerHTML=signalHeader(evaluateBuy(),true)
+}
+function mountSignal(){
+ if($('sigChoice'))$('sigChoice').onchange=()=>{selectedDeal=currentDeals()[n('sigChoice')];repaintSignal()}
+ if(D.auto&&!busy&&!sessionOnly&&Date.now()-lastCheck>59000)refresh()
+ if(D.auto&&!sessionOnly&&Date.now()-historyAttempt>300000&&(!D.hist.length||(/^Yahoo Finance/.test(D.histSource)&&D.historyFetched!==day())))fetchHistory(true)
+}
+
+desktop()
+</script></body></html>

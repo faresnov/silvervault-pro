@@ -1,0 +1,4 @@
+set -e
+gcc -S -O2 -mabi=ms -mno-red-zone -fshort-wchar -ffreestanding -fno-asynchronous-unwind-tables -fno-stack-protector -fPIE -fno-builtin -fno-ident -fno-toplevel-reorder -fno-merge-constants -o vault.s vault.c
+python asm.py
+ld -mi386pep --subsystem windows:6.2 --image-base 0x400000 --dynamicbase --nxcompat -e entry -s -o SilverVaultPro.exe vault.obj lib*.a
