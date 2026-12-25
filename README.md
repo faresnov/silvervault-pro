@@ -1,4 +1,6 @@
-# Silver Vault Pro
+# SilverVault Pro
+
+**Personal precious-metals inventory source preview.** [Try the offline calculator](https://faresnov.com/open-source/inventory-calculator). Native desktop build remains a preview.
 
 [![Automated release](https://github.com/faresnov/silvervault-pro/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/silvervault-pro/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/silvervault-pro?include_prereleases)](https://github.com/faresnov/silvervault-pro/releases)
 A privacy-oriented personal precious-metal inventory and market-analysis desktop application. This public **1.5 source snapshot** is based on a personal experimental project; the app's private starter holdings and preferences have been removed. No executable binaries, saved vaults, price history or personal financial records are included.
@@ -34,3 +36,9 @@ Preserved privacy-sanitized v1.5 desktop source plus a new platform-independent 
 - [Engineering tutorial & reference](docs/ENGINEERING_GUIDE.md)
 - [Changelog](CHANGELOG.md)
 - [Contribution guide](CONTRIBUTING.md)
+
+## Explore related projects
+
+- [SilverVault iOS](https://github.com/faresnov/silvervault-ios) — Swift inventory model and mobile source preview
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/silvervault-pro/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
